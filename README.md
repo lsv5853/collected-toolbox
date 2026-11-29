@@ -40,6 +40,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [FlClash](https://github.com/chen08209/FlClash)（★57,657） | [lsv5853/FlClash](https://github.com/lsv5853/FlClash) | 全平台 Clash 客户端 · Cross-platform Clash client | GPL-3.0 |
 | [frp](https://github.com/fatedier/frp)（★110,095） | [lsv5853/frp](https://github.com/lsv5853/frp) | 内网穿透 · NAT traversal / reverse proxy | Apache-2.0 |
 | [tailscale](https://github.com/tailscale/tailscale)（★39,794） | [lsv5853/tailscale](https://github.com/lsv5853/tailscale) | Tailscale 官方客户端：最简单的 WireGuard 组网（在用） · Official Tailscale client: the easiest WireGuard mesh VPN (in use) | BSD-3-Clause |
+| [gluetun](https://github.com/passteque/gluetun)（★16,225） | [lsv5853/gluetun](https://github.com/lsv5853/gluetun) | 轻量 Docker 里的 VPN 客户端：多家 VPN 提供商、OpenVPN/WireGuard、DNS over TLS · Thin Docker VPN client for multiple providers: OpenVPN/WireGuard, DNS over TLS, built-in proxies | MIT |
 
 ## AI · AI Tools
 
@@ -240,6 +241,8 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [mergekit](https://github.com/arcee-ai/mergekit)（★7,492） | [lsv5853/mergekit](https://github.com/lsv5853/mergekit) | 合并预训练大模型的工具箱 · Toolkit for merging pretrained large language models | LGPL-3.0 |
 | [speech-to-speech](https://github.com/huggingface/speech-to-speech)（★13,809） | [lsv5853/speech-to-speech](https://github.com/lsv5853/speech-to-speech) | 用开源模型搭建语音智能体的框架与示例 · Build voice agents with open-source models | Apache-2.0 |
 | [openwhispr](https://github.com/OpenWhispr/openwhispr)（★12,360） | [lsv5853/openwhispr](https://github.com/lsv5853/openwhispr) | 本地语音转文字听写 App：Whisper/Parakeet 本地识别，隐私优先、跨平台 · Privacy-first voice-to-text dictation app with local Whisper/Parakeet models, cross-platform | MIT |
+| [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai)（★9,633） | [lsv5853/gentle-ai](https://github.com/lsv5853/gentle-ai) | 给 Claude Code/Cursor/OpenCode 等编程智能体配持久记忆、技能与 MCP，一次配置多处用 · Configures AI coding agents with persistent memory, skills and workflows | MIT |
+| [paritok-4b-v1](https://github.com/Paritok-official/paritok-4b-v1)（★1,420） | [lsv5853/paritok-4b-v1](https://github.com/lsv5853/paritok-4b-v1) | AI 编程智能体的压缩网关：省 token、塞进 3 倍上下文 · Non-destructive compression gateway for AI coding agents — cuts token bills, fits ~3x more turns | Apache-2.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -378,6 +381,27 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [note-gen](https://github.com/codexu/note-gen)（★13,071） | [lsv5853/note-gen](https://github.com/lsv5853/note-gen) | 本地优先的 Markdown 笔记 App：随手记、AI 整理成清晰笔记 · Local-first Markdown notes app that turns scattered records into clear notes with AI | GPL-3.0 |
 | [omniget](https://github.com/tonhowtf/omniget)（★14,756） | [lsv5853/omniget](https://github.com/lsv5853/omniget) | 本地 MCP 服务器：让编程智能体用你自己的电脑与已登录账号，还能下载音视频 · Local MCP server letting coding agents use your own computer and logged-in accounts, plus downloads | GPL-3.0 |
 | [pdfcraft](https://github.com/PDFCraftTool/pdfcraft)（★9,900） | [lsv5853/pdfcraft-1](https://github.com/lsv5853/pdfcraft-1) | 浏览器里跑的免费 PDF 工具箱：90+ 工具，编辑转换合并分割全本地完成不上传 · Free privacy-focused PDF toolkit with 90+ tools running entirely in your browser | AGPL-3.0 |
+| [xpipe](https://github.com/xpipe-io/xpipe)（★14,675） | [lsv5853/xpipe](https://github.com/lsv5853/xpipe) | 桌面端统一管理全部服务器：SSH、Docker、数据库一站式连接 · Desktop client to access your entire server infrastructure: SSH, Docker, databases | Apache-2.0 |
+| [OpenCLI](https://github.com/jackwener/OpenCLI)（★31,357） | [lsv5853/OpenCLI](https://github.com/lsv5853/OpenCLI) | 把任意网站变成命令行：用已登录浏览器让 AI 智能体操作网站 · Turn any website into a CLI and let AI agents use your logged-in browser | Apache-2.0 |
+| [material-ui](https://github.com/mui/material-ui)（★99,423） | [lsv5853/material-ui](https://github.com/lsv5853/material-ui) | 最全的 React 组件库：实现 Material Design，免费 · Comprehensive React component library implementing Google's Material Design, free forever | MIT |
+| [chakra-ui](https://github.com/chakra-ui/chakra-ui)（★40,761） | [lsv5853/chakra-ui](https://github.com/lsv5853/chakra-ui) | 快速搭 SaaS 产品的 React 组件系统 · Component system for building SaaS products with speed | MIT |
+| [mantine](https://github.com/mantinedev/mantine)（★32,038） | [lsv5853/mantine](https://github.com/lsv5853/mantine) | 功能齐全的 React 组件库：表单、表格、图表一应俱全 · Fully featured React components library | MIT |
+| [anime](https://github.com/juliangarnier/anime)（★75,257） | [lsv5853/anime](https://github.com/lsv5853/anime) | 轻量 JavaScript 动效引擎：网页动画一把梭 · Lightweight JavaScript animation engine | MIT |
+| [motion](https://github.com/motiondivision/motion)（★35,815） | [lsv5853/motion](https://github.com/lsv5853/motion) | 现代 React/JS 动效库：流畅动画几行代码 · Modern animation library for React and JavaScript | MIT |
+| [vue-data-ui](https://github.com/graphieros/vue-data-ui)（★2,458） | [lsv5853/vue-data-ui](https://github.com/lsv5853/vue-data-ui) | Vue 3 数据可视化组件库：讲好数据故事 · Vue 3 data visualization components library for eloquent data storytelling | MIT |
+| [payload](https://github.com/payloadcms/payload)（★46,051） | [lsv5853/payload](https://github.com/lsv5853/payload) | 开源全栈 Next.js 框架：自带后台与 API 的无头 CMS · Open-source fullstack Next.js framework with instant backend and admin panel | MIT |
+| [appsmith](https://github.com/appsmithorg/appsmith)（★41,324） | [lsv5853/appsmith](https://github.com/lsv5853/appsmith) | 低代码搭管理后台与内部工具：接 25+ 数据库与任意 API · Low-code platform to build admin panels and internal tools, 25+ databases and any API | Apache-2.0 |
+| [scrapy](https://github.com/scrapy/scrapy)（★65,689） | [lsv5853/scrapy](https://github.com/lsv5853/scrapy) | Python 爬虫框架基石：快速抓取结构化数据 · Fast high-level web crawling and scraping framework for Python | BSD-3-Clause |
+| [crawlee](https://github.com/apify/crawlee)（★26,611） | [lsv5853/crawlee](https://github.com/lsv5853/crawlee) | Node.js 爬虫与浏览器自动化库：给 AI/RAG 抓数据 · Web scraping and browser automation library for Node.js — reliable crawlers for AI, LLMs and RAG | Apache-2.0 |
+| [crawlee-python](https://github.com/apify/crawlee-python)（★9,695） | [lsv5853/crawlee-python](https://github.com/lsv5853/crawlee-python) | Crawlee 的 Python 版：浏览器自动化与结构化抓取 · Python edition of Crawlee — web scraping and browser automation for reliable crawlers | Apache-2.0 |
+| [trafilatura](https://github.com/adbar/trafilatura)（★7,261） | [lsv5853/trafilatura](https://github.com/lsv5853/trafilatura) | 网页正文抽取工具：爬到的页面洗成干净文本 · Python tool to extract clean text and metadata from web pages | Apache-2.0 |
+| [crw](https://github.com/fastcrw/crw)（★1,332） | [lsv5853/crw](https://github.com/lsv5853/crw) | Rust 写的 Firecrawl 平替：抓取/爬取/搜索 API，带 MCP · Fast lightweight Firecrawl/Tavily alternative in Rust with MCP server for AI agents | AGPL-3.0 |
+| [openpanel](https://github.com/Openpanel-dev/openpanel)（★7,335） | [lsv5853/openpanel](https://github.com/lsv5853/openpanel) | 开源网站与产品分析平台：Mixpanel 平替，可自托管 · Open-source web and product analytics, a Mixpanel alternative with optional self-hosting | AGPL-3.0 |
+| [hetzner-radar](https://github.com/elsbrock/hetzner-radar)（★416） | [lsv5853/hetzner-radar](https://github.com/lsv5853/hetzner-radar) | 盯 Hetzner 独服拍卖价：捡便宜服务器的好帮手 · Track prices of the Hetzner dedicated server auction | AGPL-3.0 |
+| [hyperswitch](https://github.com/juspay/hyperswitch)（★45,942） | [lsv5853/hyperswitch](https://github.com/lsv5853/hyperswitch) | 开源支付平台：一次接入多家支付、风控与代付 · Open-source composable payments platform, PCI compliant, self-host or SaaS | Apache-2.0 |
+| [saleor](https://github.com/saleor/saleor)（★23,619） | [lsv5853/saleor](https://github.com/lsv5853/saleor) | 高性能无头电商 API：搭独立站的底座 · High performance composable headless commerce API | BSD-3-Clause |
+| [lago](https://github.com/getlago/lago)（★10,937） | [lsv5853/lago](https://github.com/lsv5853/lago) | 开源按量计费 API：订阅、用量与收入分析一套 · Open-source metering and usage-based billing API | AGPL-3.0 |
+| [killbill](https://github.com/killbill/killbill)（★5,873） | [lsv5853/killbill](https://github.com/lsv5853/killbill) | 开源订阅计费与支付平台 · Open-source subscription billing and payments platform | Apache-2.0 |
 
 ## 短视频 · Short Video
 
@@ -490,3 +514,5 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [ytdl-sub](https://github.com/jmbannon/ytdl-sub)（★3,047） | [lsv5853/ytdl-sub](https://github.com/lsv5853/ytdl-sub) | 用 yt-dlp 自动订阅下载频道并生成元数据，适合 NAS 无人值守入库 · Automate channel subscription downloads with yt-dlp and metadata generation, NAS-friendly | GPL-3.0 |
 | [YTSage](https://github.com/oop7/YTSage)（★4,737） | [lsv5853/YTSage](https://github.com/lsv5853/YTSage) | 界面干净的现代 YouTube 下载器：任意画质加抽音频 · Modern YouTube downloader with a clean UI, any quality plus audio extraction | MIT |
 | [YTPro](https://github.com/prateek-chaubey/YTPro)（★2,744） | [lsv5853/YTPro](https://github.com/lsv5853/YTPro) | 支持老安卓版本的 YouTube 客户端：后台播放加下载 · YouTube client for old Android versions with background playback and downloads | MIT |
+| [manim](https://github.com/ManimCommunity/manim)（★43,107） | [lsv5853/manim](https://github.com/lsv5853/manim) | 用 Python 代码做数学动画：课程讲解视频的好帮手 · Python framework for creating mathematical animations — great for course explainer videos | MIT |
+| [html-video](https://github.com/nexu-io/html-video)（★4,947） | [lsv5853/html-video](https://github.com/lsv5853/html-video) | HTML 转视频：写 HTML/CSS 就出 MP4，编程智能体也能调 · Programmatic video for coding agents — turn HTML, CSS and data into real MP4s | Apache-2.0 |
