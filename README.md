@@ -25,6 +25,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot)（★42,966） | [lsv5853/AstrBot](https://github.com/lsv5853/AstrBot) | 多平台 AI 机器人框架 · Multi-platform AI bot framework | AGPL-3.0 |
 | [TrendRadar](https://github.com/sansan0/TrendRadar)（★63,137） | [lsv5853/TrendRadar](https://github.com/lsv5853/TrendRadar) | 热点趋势监控与选题 · Trend monitoring for topic picking | GPL-3.0 |
 | [res-downloader](https://github.com/putyy/res-downloader)（★20,809） | [lsv5853/res-downloader](https://github.com/lsv5853/res-downloader) | 视频号等多平台资源下载 · Resource downloader for WeChat Channels & more | Apache-2.0 |
+| [postiz-cheap](https://github.com/SamurAIGPT/postiz-cheap)（★1,435） | [lsv5853/postiz-cheap](https://github.com/lsv5853/postiz-cheap) | 免费开源的社媒排期工具：AI 写帖、内容日历，8 个平台一键发布，可自托管 · Free open-source social media scheduler with AI post writer and content calendar; publish to 8 platforms, self-hostable | MIT |
 
 ## 代理 · Proxy & Networking
 
@@ -248,6 +249,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [CLI-WeChat-Bridge](https://github.com/UNLINEARITY/CLI-WeChat-Bridge)（★582） | [lsv5853/CLI-WeChat-Bridge](https://github.com/lsv5853/CLI-WeChat-Bridge) | 把微信（官方 iLink）/企业微信/Telegram 桥接到本地 Codex、Claude Code 等 CLI · Bridge WeChat (official iLink), WeCom and Telegram to local Codex / Claude Code CLIs | AGPL-3.0 |
 | [wechatbot](https://github.com/corespeed-io/wechatbot)（★710） | [lsv5853/wechatbot](https://github.com/lsv5853/wechatbot) | 微信 iLink Bot SDK：5 分钟让任何 AI Agent 接入个人微信（腾讯官方通道） · WeChat iLink Bot SDK: connect any AI agent to personal WeChat via Tencent's official channel in minutes | MIT |
 | [wechat-acp](https://github.com/formulahendry/wechat-acp)（★856） | [lsv5853/wechat-acp](https://github.com/lsv5853/wechat-acp) | 微信↔ACP 智能体桥：把微信消息转给 Claude 等 ACP 兼容 AI 智能体（iLink 通道） · Bridge WeChat messages to any ACP-compatible AI agent such as Claude, via the official iLink channel | MIT |
+| [youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills)（★394） | [lsv5853/youtube-research-skills](https://github.com/lsv5853/youtube-research-skills) | YouTube 调研的 AI 智能体技能包：爆款视频、选题验证、竞品分析、标题公式 · AI agent skills for YouTube research: outlier videos, niche validation, competitor research, title formulas | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -419,6 +421,9 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [nonebot2](https://github.com/nonebot/nonebot2)（★7,785） | [lsv5853/nonebot2](https://github.com/lsv5853/nonebot2) | NoneBot2 跨平台异步聊天机器人框架：多平台适配器统一接入 · NoneBot2 cross-platform async chatbot framework with unified multi-platform adapters | MIT |
 | [koishi](https://github.com/koishijs/koishi)（★6,361） | [lsv5853/koishi](https://github.com/lsv5853/koishi) | Koishi 跨平台聊天机器人框架：插件生态丰富，多平台统一开发 · Koishi cross-platform chatbot framework with a rich plugin ecosystem | MIT |
 | [lark-coding-agent-bridge](https://github.com/zarazhangrui/lark-coding-agent-bridge)（★2,870） | [lsv5853/lark-coding-agent-bridge](https://github.com/lsv5853/lark-coding-agent-bridge) | 飞书桥接本地编程智能体：在飞书里指挥 Claude Code / Codex 干活 · Bridge Feishu/Lark chat to local Claude Code or Codex CLI agents | MIT |
+| [tiptap](https://github.com/ueberdosis/tiptap)（★39,176） | [lsv5853/tiptap](https://github.com/lsv5853/tiptap) | 无头富文本编辑器框架：给网站/后台搭编辑器 · Headless rich text editor framework for the web | MIT |
+| [table](https://github.com/TanStack/table)（★28,666） | [lsv5853/table](https://github.com/lsv5853/table) | 无头表格/数据网格 UI：React、Vue、Solid、Svelte 通用 · Headless UI for powerful tables & datagrids across React, Vue, Solid and Svelte | MIT |
+| [reddit-ai-trends](https://github.com/liyedanpdx/reddit-ai-trends)（★878） | [lsv5853/reddit-ai-trends](https://github.com/lsv5853/reddit-ai-trends) | 每天盯 Reddit 的 AI 圈热点：中英双语自动分析排行，早 6 点更新 · Daily Reddit AI-trend radar: auto-analyzes AI communities in English and Chinese, updated 6 AM | MIT |
 
 ## 短视频 · Short Video
 
@@ -533,3 +538,8 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [YTPro](https://github.com/prateek-chaubey/YTPro)（★2,744） | [lsv5853/YTPro](https://github.com/lsv5853/YTPro) | 支持老安卓版本的 YouTube 客户端：后台播放加下载 · YouTube client for old Android versions with background playback and downloads | MIT |
 | [manim](https://github.com/ManimCommunity/manim)（★43,107） | [lsv5853/manim](https://github.com/lsv5853/manim) | 用 Python 代码做数学动画：课程讲解视频的好帮手 · Python framework for creating mathematical animations — great for course explainer videos | MIT |
 | [html-video](https://github.com/nexu-io/html-video)（★4,947） | [lsv5853/html-video](https://github.com/lsv5853/html-video) | HTML 转视频：写 HTML/CSS 就出 MP4，编程智能体也能调 · Programmatic video for coding agents — turn HTML, CSS and data into real MP4s | Apache-2.0 |
+| [SmartSub](https://github.com/buxuku/SmartSub)（★6,218） | [lsv5853/SmartSub](https://github.com/lsv5853/SmartSub) | 视频转字幕、翻译、AI 配音与声音克隆、字幕烧录的一站式桌面工具，本地 Whisper 离线转写 · All-in-one desktop tool: video to subtitles, translation, AI dubbing & voice cloning, burn-in; local Whisper offline transcription | MIT |
+| [YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop)（★5,916） | [lsv5853/YouDub-Desktop](https://github.com/lsv5853/YouDub-Desktop) | 开源 AI 视频翻译配音：语音识别、字幕翻译、声音克隆、混音渲染，支持 YouTube/B站 · Open-source AI video localization and dubbing: ASR, subtitle translation, voice cloning, audio mixing for YouTube/Bilibili | Apache-2.0 |
+| [auto-subs](https://github.com/tmoroney/auto-subs)（★4,635） | [lsv5853/auto-subs](https://github.com/lsv5853/auto-subs) | 本机生成字幕，直连 DaVinci Resolve、Premiere、After Effects · On-device subtitle generation that plugs directly into DaVinci Resolve, Premiere and After Effects | MIT |
+| [subtitleedit](https://github.com/SubtitleEdit/subtitleedit)（★15,172） | [lsv5853/subtitleedit](https://github.com/lsv5853/subtitleedit) | 老牌开源字幕编辑器：校对、翻译、时间轴调整一把梭 · Veteran open-source subtitle editor: proofreading, translation and timing in one place | MIT |
+| [ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)（★15,330） | [lsv5853/ACE-Step-1.5](https://github.com/lsv5853/ACE-Step-1.5) | 本地 AI 音乐生成模型，号称比肩商业方案，支持 Mac/AMD/Intel/CUDA · Local AI music generation model rivalling commercial options; runs on Mac, AMD, Intel and CUDA | MIT |
