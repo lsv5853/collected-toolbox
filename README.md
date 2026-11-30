@@ -243,6 +243,11 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [openwhispr](https://github.com/OpenWhispr/openwhispr)（★12,360） | [lsv5853/openwhispr](https://github.com/lsv5853/openwhispr) | 本地语音转文字听写 App：Whisper/Parakeet 本地识别，隐私优先、跨平台 · Privacy-first voice-to-text dictation app with local Whisper/Parakeet models, cross-platform | MIT |
 | [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai)（★9,633） | [lsv5853/gentle-ai](https://github.com/lsv5853/gentle-ai) | 给 Claude Code/Cursor/OpenCode 等编程智能体配持久记忆、技能与 MCP，一次配置多处用 · Configures AI coding agents with persistent memory, skills and workflows | MIT |
 | [paritok-4b-v1](https://github.com/Paritok-official/paritok-4b-v1)（★1,420） | [lsv5853/paritok-4b-v1](https://github.com/lsv5853/paritok-4b-v1) | AI 编程智能体的压缩网关：省 token、塞进 3 倍上下文 · Non-destructive compression gateway for AI coding agents — cuts token bills, fits ~3x more turns | Apache-2.0 |
+| [botmux](https://github.com/deepcoldy/botmux)（★2,230） | [lsv5853/botmux](https://github.com/lsv5853/botmux) | BotMux：飞书/Lark 桥接 Claude Code、Codex 等 AI 编程 CLI · BotMux bridges Feishu/Lark to AI coding CLIs such as Claude Code and Codex | MIT |
+| [MuseBot](https://github.com/yincongcyincong/MuseBot)（★1,831） | [lsv5853/MuseBot](https://github.com/lsv5853/MuseBot) | MuseBot 多平台 AI 机器人网关：Telegram、飞书、钉钉、企业微信、QQ、微信一站接入 · MuseBot multi-platform AI bot gateway: Telegram, Lark, DingTalk, WeCom, QQ and WeChat in one service | MIT |
+| [CLI-WeChat-Bridge](https://github.com/UNLINEARITY/CLI-WeChat-Bridge)（★582） | [lsv5853/CLI-WeChat-Bridge](https://github.com/lsv5853/CLI-WeChat-Bridge) | 把微信（官方 iLink）/企业微信/Telegram 桥接到本地 Codex、Claude Code 等 CLI · Bridge WeChat (official iLink), WeCom and Telegram to local Codex / Claude Code CLIs | AGPL-3.0 |
+| [wechatbot](https://github.com/corespeed-io/wechatbot)（★710） | [lsv5853/wechatbot](https://github.com/lsv5853/wechatbot) | 微信 iLink Bot SDK：5 分钟让任何 AI Agent 接入个人微信（腾讯官方通道） · WeChat iLink Bot SDK: connect any AI agent to personal WeChat via Tencent's official channel in minutes | MIT |
+| [wechat-acp](https://github.com/formulahendry/wechat-acp)（★856） | [lsv5853/wechat-acp](https://github.com/lsv5853/wechat-acp) | 微信↔ACP 智能体桥：把微信消息转给 Claude 等 ACP 兼容 AI 智能体（iLink 通道） · Bridge WeChat messages to any ACP-compatible AI agent such as Claude, via the official iLink channel | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -412,6 +417,8 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [oapi-sdk-python](https://github.com/larksuite/oapi-sdk-python)（★574） | [lsv5853/oapi-sdk-python](https://github.com/lsv5853/oapi-sdk-python) | 飞书/Lark 官方 Python SDK：机器人消息、事件订阅与开放平台 API · Official Feishu/Lark Python SDK: bot messages, event subscriptions and Open Platform APIs | MIT |
 | [dingtalk-plugin](https://github.com/jenkinsci/dingtalk-plugin)（★363） | [lsv5853/dingtalk-plugin](https://github.com/lsv5853/dingtalk-plugin) | Jenkins 钉钉通知插件：构建结果经钉钉机器人 webhook 推送 · Jenkins DingTalk plugin: push build results through DingTalk robot webhooks | MIT |
 | [nonebot2](https://github.com/nonebot/nonebot2)（★7,785） | [lsv5853/nonebot2](https://github.com/lsv5853/nonebot2) | NoneBot2 跨平台异步聊天机器人框架：多平台适配器统一接入 · NoneBot2 cross-platform async chatbot framework with unified multi-platform adapters | MIT |
+| [koishi](https://github.com/koishijs/koishi)（★6,361） | [lsv5853/koishi](https://github.com/lsv5853/koishi) | Koishi 跨平台聊天机器人框架：插件生态丰富，多平台统一开发 · Koishi cross-platform chatbot framework with a rich plugin ecosystem | MIT |
+| [lark-coding-agent-bridge](https://github.com/zarazhangrui/lark-coding-agent-bridge)（★2,870） | [lsv5853/lark-coding-agent-bridge](https://github.com/lsv5853/lark-coding-agent-bridge) | 飞书桥接本地编程智能体：在飞书里指挥 Claude Code / Codex 干活 · Bridge Feishu/Lark chat to local Claude Code or Codex CLI agents | MIT |
 
 ## 短视频 · Short Video
 
