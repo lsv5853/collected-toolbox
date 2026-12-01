@@ -26,6 +26,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [TrendRadar](https://github.com/sansan0/TrendRadar)（★63,137） | [lsv5853/TrendRadar](https://github.com/lsv5853/TrendRadar) | 热点趋势监控与选题 · Trend monitoring for topic picking | GPL-3.0 |
 | [res-downloader](https://github.com/putyy/res-downloader)（★20,809） | [lsv5853/res-downloader](https://github.com/lsv5853/res-downloader) | 视频号等多平台资源下载 · Resource downloader for WeChat Channels & more | Apache-2.0 |
 | [postiz-cheap](https://github.com/SamurAIGPT/postiz-cheap)（★1,435） | [lsv5853/postiz-cheap](https://github.com/lsv5853/postiz-cheap) | 免费开源的社媒排期工具：AI 写帖、内容日历，8 个平台一键发布，可自托管 · Free open-source social media scheduler with AI post writer and content calendar; publish to 8 platforms, self-hostable | MIT |
+| [postmill-app](https://github.com/postmill-ai/postmill-app)（★353） | [lsv5853/postmill-app](https://github.com/lsv5853/postmill-app) | 开源社媒管理平台：45+ 渠道排期发布，自带 AI 创意套件，可自托管 · Open-source social media management with Creative Suite: design, publish, schedule and engage across 45+ channels | AGPL-3.0 |
 
 ## 代理 · Proxy & Networking
 
@@ -250,6 +251,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [wechatbot](https://github.com/corespeed-io/wechatbot)（★710） | [lsv5853/wechatbot](https://github.com/lsv5853/wechatbot) | 微信 iLink Bot SDK：5 分钟让任何 AI Agent 接入个人微信（腾讯官方通道） · WeChat iLink Bot SDK: connect any AI agent to personal WeChat via Tencent's official channel in minutes | MIT |
 | [wechat-acp](https://github.com/formulahendry/wechat-acp)（★856） | [lsv5853/wechat-acp](https://github.com/lsv5853/wechat-acp) | 微信↔ACP 智能体桥：把微信消息转给 Claude 等 ACP 兼容 AI 智能体（iLink 通道） · Bridge WeChat messages to any ACP-compatible AI agent such as Claude, via the official iLink channel | MIT |
 | [youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills)（★394） | [lsv5853/youtube-research-skills](https://github.com/lsv5853/youtube-research-skills) | YouTube 调研的 AI 智能体技能包：爆款视频、选题验证、竞品分析、标题公式 · AI agent skills for YouTube research: outlier videos, niche validation, competitor research, title formulas | MIT |
+| [crewAI](https://github.com/crewAIInc/crewAI)（★61,386） | [lsv5853/crewAI](https://github.com/lsv5853/crewAI) | 多智能体编排框架：角色分工协作完成任务 · Foundational multi-agent orchestration framework: role-playing AI agents collaborating on tasks | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -543,3 +545,11 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [auto-subs](https://github.com/tmoroney/auto-subs)（★4,635） | [lsv5853/auto-subs](https://github.com/lsv5853/auto-subs) | 本机生成字幕，直连 DaVinci Resolve、Premiere、After Effects · On-device subtitle generation that plugs directly into DaVinci Resolve, Premiere and After Effects | MIT |
 | [subtitleedit](https://github.com/SubtitleEdit/subtitleedit)（★15,172） | [lsv5853/subtitleedit](https://github.com/lsv5853/subtitleedit) | 老牌开源字幕编辑器：校对、翻译、时间轴调整一把梭 · Veteran open-source subtitle editor: proofreading, translation and timing in one place | MIT |
 | [ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)（★15,330） | [lsv5853/ACE-Step-1.5](https://github.com/lsv5853/ACE-Step-1.5) | 本地 AI 音乐生成模型，号称比肩商业方案，支持 Mac/AMD/Intel/CUDA · Local AI music generation model rivalling commercial options; runs on Mac, AMD, Intel and CUDA | MIT |
+| [mulmocast-cli](https://github.com/receptron/mulmocast-cli)（★482） | [lsv5853/mulmocast-cli](https://github.com/lsv5853/mulmocast-cli) | AI 播客与视频生成：文字稿转播客/视频，自动配音配图 · AI podcast & video generator CLI: turn scripts into multi-voice podcasts and videos | AGPL-3.0 |
+| [native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image)（★3,020） | [lsv5853/native-subtitle-quote-image](https://github.com/lsv5853/native-subtitle-quote-image) | 保留视频内嵌字幕，精确取帧生成 3:4 社交长图，Agent Skill · Agent Skill: turn video subtitle quotes into 3:4 social long-images with exact frame capture | MIT |
+| [synfig](https://github.com/synfig/synfig)（★2,490） | [lsv5853/synfig](https://github.com/lsv5853/synfig) | 老牌开源 2D 动画制作软件：骨骼动画、矢量补间 · Open-source 2D animation studio, handy for course explainer animations | GPL-3.0 |
+| [yutto](https://github.com/yutto-dev/yutto)（★2,182） | [lsv5853/yutto](https://github.com/lsv5853/yutto) | B 站视频下载器：番剧、投稿、收藏夹批量下 · A cute, opinionated Bilibili video downloader (CLI) | GPL-3.0 |
+| [M3U8Quicker](https://github.com/Liubsyy/M3U8Quicker)（★249） | [lsv5853/M3U8Quicker](https://github.com/lsv5853/M3U8Quicker) | 跨平台 M3U8/DASH/MP4 下载与直播录制：多线程、断点续传、AES 解密 · Cross-platform HLS/DASH/MP4 downloader and live stream recorder: multi-threaded, resumable, one-click browser sniffing | Apache-2.0 |
+| [TwitchLink](https://github.com/devhotteok/TwitchLink)（★718） | [lsv5853/TwitchLink](https://github.com/lsv5853/TwitchLink) | Twitch 直播/录播/切片下载录制，图形界面 · Twitch stream, VOD and clip downloader/recorder (GUI) | MIT |
+| [MyTube](https://github.com/franklioxygen/MyTube)（★1,305） | [lsv5853/MyTube](https://github.com/lsv5853/MyTube) | 自托管 YouTube/B 站/Twitch 下载与播放：订阅自动下、Docker 部署、内置 Cloudflare Tunnel · Self-hosted video downloader and media library: channel subscriptions and auto-downloads for YouTube, Bilibili, Twitch | MIT |
+| [BiliDownloader](https://github.com/Majjcom/BiliDownloader)（★942） | [lsv5853/BiliDownloader](https://github.com/lsv5853/BiliDownloader) | 简洁好用的 B 站视频下载器，图形界面 · Simple, easy-to-use Bilibili video downloader (GUI) | MIT |
