@@ -43,6 +43,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [frp](https://github.com/fatedier/frp)（★110,095） | [lsv5853/frp](https://github.com/lsv5853/frp) | 内网穿透 · NAT traversal / reverse proxy | Apache-2.0 |
 | [tailscale](https://github.com/tailscale/tailscale)（★39,794） | [lsv5853/tailscale](https://github.com/lsv5853/tailscale) | Tailscale 官方客户端：最简单的 WireGuard 组网（在用） · Official Tailscale client: the easiest WireGuard mesh VPN (in use) | BSD-3-Clause |
 | [gluetun](https://github.com/passteque/gluetun)（★16,225） | [lsv5853/gluetun](https://github.com/lsv5853/gluetun) | 轻量 Docker 里的 VPN 客户端：多家 VPN 提供商、OpenVPN/WireGuard、DNS over TLS · Thin Docker VPN client for multiple providers: OpenVPN/WireGuard, DNS over TLS, built-in proxies | MIT |
+| [v2rayNG](https://github.com/2dust/v2rayNG)（★66,934） | [lsv5853/v2rayNG](https://github.com/lsv5853/v2rayNG) | 安卓端 V2Ray 客户端：支持 Xray 与 v2fly 内核 · V2Ray client for Android, supports Xray and v2fly cores | GPL-3.0 |
 
 ## AI · AI Tools
 
@@ -262,6 +263,10 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [bisheng](https://github.com/dataelement/bisheng)（★12,465） | [lsv5853/bisheng](https://github.com/lsv5853/bisheng) | 企业级开源 Agent 平台：智能体、工作流、RAG、知识管理一体 · Open-source enterprise Agent platform: agents, workflows, RAG and knowledge management in one | Apache-2.0 |
 | [mcp-go](https://github.com/mark3labs/mcp-go)（★9,266） | [lsv5853/mcp-go](https://github.com/lsv5853/mcp-go) | Go 版 MCP 协议实现：LLM 应用接外部数据源与工具 · Go implementation of the Model Context Protocol for connecting LLM apps to data sources and tools | MIT |
 | [OpenBitFun](https://github.com/openBitFun/OpenBitFun)（★4,657） | [lsv5853/OpenBitFun](https://github.com/lsv5853/OpenBitFun) | Rust 高性能智能体运行时 + 桌面应用：代码助手之外的通用工作助手 · High-performance Rust agent runtime with a desktop app: general-purpose tasks beyond coding | MIT |
+| [inference](https://github.com/xorbitsai/inference)（★9,686） | [lsv5853/inference](https://github.com/lsv5853/inference) | 开源大模型推理平台：语言、视觉、向量、图像、音频、视频模型一站式部署，笔记本到集群都能跑 · Open-source inference platform for language, vision, embedding, image, audio and video models; deploy from a laptop to a cluster | Apache-2.0 |
+| [oumi](https://github.com/oumi-ai/oumi)（★9,439） | [lsv5853/oumi](https://github.com/lsv5853/oumi) | 开源大模型微调/评测/部署一体工具：SFT/RL 微调 Qwen、Gemma 等开放模型 · Fine-tune (SFT/RL), evaluate and deploy open LLMs/VLMs such as Qwen and Gemma in one toolkit | Apache-2.0 |
+| [oriveo](https://github.com/oriveo/oriveo)（★570） | [lsv5853/oriveo](https://github.com/lsv5853/oriveo) | 自带 Key 的多模型 AI 聊天客户端：iOS、安卓、网页三端，支持 OpenAI、Gemini、DeepSeek、OpenRouter 等十余家 · Bring-your-own-key multi-model AI chat client for iOS, Android and web; OpenAI, Gemini, DeepSeek, OpenRouter and more | AGPL-3.0 |
+| [freellmapi](https://github.com/tashfeenahmed/freellmapi)（★61,008） | [lsv5853/freellmapi](https://github.com/lsv5853/freellmapi) | 免费层聚合网关：数十家免费 LLM 额度汇总成一个 OpenAI 兼容接口，自动切换、按 Key 计量 · Free-tier LLM aggregator gateway: dozens of providers' free tiers behind one OpenAI-compatible endpoint with smart routing and per-key usage tracking | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -436,6 +441,11 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [tiptap](https://github.com/ueberdosis/tiptap)（★39,176） | [lsv5853/tiptap](https://github.com/lsv5853/tiptap) | 无头富文本编辑器框架：给网站/后台搭编辑器 · Headless rich text editor framework for the web | MIT |
 | [table](https://github.com/TanStack/table)（★28,666） | [lsv5853/table](https://github.com/lsv5853/table) | 无头表格/数据网格 UI：React、Vue、Solid、Svelte 通用 · Headless UI for powerful tables & datagrids across React, Vue, Solid and Svelte | MIT |
 | [reddit-ai-trends](https://github.com/liyedanpdx/reddit-ai-trends)（★878） | [lsv5853/reddit-ai-trends](https://github.com/lsv5853/reddit-ai-trends) | 每天盯 Reddit 的 AI 圈热点：中英双语自动分析排行，早 6 点更新 · Daily Reddit AI-trend radar: auto-analyzes AI communities in English and Chinese, updated 6 AM | MIT |
+| [wg-easy](https://github.com/wg-easy/wg-easy)（★27,646） | [lsv5853/wg-easy](https://github.com/lsv5853/wg-easy) | 最简单的 WireGuard VPN 部署：网页管理界面，一键建隧道 · The easiest way to run WireGuard VPN, with a web-based admin UI | AGPL-3.0 |
+| [databasement](https://github.com/David-Crty/databasement)（★2,647） | [lsv5853/databasement](https://github.com/lsv5853/databasement) | 自托管数据库备份管家：定时备份 MySQL/PostgreSQL/MongoDB 等，支持 S3、SFTP、本地存储 · Self-hosted database backup manager with web UI: schedule and restore MySQL, PostgreSQL, MongoDB and more to S3, SFTP or local storage | MIT |
+| [cc-switch](https://github.com/farion1231/cc-switch)（★158,494） | [lsv5853/cc-switch](https://github.com/lsv5853/cc-switch) | 跨平台桌面助手：一处切换管理 Claude Code、Codex、OpenCode 等多个 AI 编程助手 · Cross-platform desktop all-in-one assistant for Claude Code, Codex, OpenCode and more AI coding CLIs | MIT |
+| [CopilotForXcode](https://github.com/github/CopilotForXcode)（★6,410） | [lsv5853/CopilotForXcode](https://github.com/lsv5853/CopilotForXcode) | Xcode 上的 AI 编程助手：GitHub Copilot 官方 Xcode 扩展 · GitHub Copilot for Xcode: official AI coding assistant for Xcode | MIT |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec)（★76,179） | [lsv5853/OpenSpec](https://github.com/lsv5853/OpenSpec) | 规格驱动开发工具：让 AI 编程助手按规范写代码 · Spec-driven development (SDD) for AI coding assistants | MIT |
 
 ## 短视频 · Short Video
 
