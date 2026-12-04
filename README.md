@@ -27,6 +27,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [res-downloader](https://github.com/putyy/res-downloader)（★20,809） | [lsv5853/res-downloader](https://github.com/lsv5853/res-downloader) | 视频号等多平台资源下载 · Resource downloader for WeChat Channels & more | Apache-2.0 |
 | [postiz-cheap](https://github.com/SamurAIGPT/postiz-cheap)（★1,435） | [lsv5853/postiz-cheap](https://github.com/lsv5853/postiz-cheap) | 免费开源的社媒排期工具：AI 写帖、内容日历，8 个平台一键发布，可自托管 · Free open-source social media scheduler with AI post writer and content calendar; publish to 8 platforms, self-hostable | MIT |
 | [postmill-app](https://github.com/postmill-ai/postmill-app)（★353） | [lsv5853/postmill-app](https://github.com/lsv5853/postmill-app) | 开源社媒管理平台：45+ 渠道排期发布，自带 AI 创意套件，可自托管 · Open-source social media management with Creative Suite: design, publish, schedule and engage across 45+ channels | AGPL-3.0 |
+| [poster-design](https://github.com/palxiao/poster-design)（★5,042） | [lsv5853/poster-design](https://github.com/lsv5853/poster-design) | 在线海报设计工具：公众号封面、电商产品图、文章长图都能做 · Online poster designer (Gaoding-style): posters, e-commerce product images, long-form article graphics and WeChat covers | AGPL-3.0 |
 
 ## 代理 · Proxy & Networking
 
@@ -267,6 +268,12 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [oumi](https://github.com/oumi-ai/oumi)（★9,439） | [lsv5853/oumi](https://github.com/lsv5853/oumi) | 开源大模型微调/评测/部署一体工具：SFT/RL 微调 Qwen、Gemma 等开放模型 · Fine-tune (SFT/RL), evaluate and deploy open LLMs/VLMs such as Qwen and Gemma in one toolkit | Apache-2.0 |
 | [oriveo](https://github.com/oriveo/oriveo)（★570） | [lsv5853/oriveo](https://github.com/lsv5853/oriveo) | 自带 Key 的多模型 AI 聊天客户端：iOS、安卓、网页三端，支持 OpenAI、Gemini、DeepSeek、OpenRouter 等十余家 · Bring-your-own-key multi-model AI chat client for iOS, Android and web; OpenAI, Gemini, DeepSeek, OpenRouter and more | AGPL-3.0 |
 | [freellmapi](https://github.com/tashfeenahmed/freellmapi)（★61,008） | [lsv5853/freellmapi](https://github.com/lsv5853/freellmapi) | 免费层聚合网关：数十家免费 LLM 额度汇总成一个 OpenAI 兼容接口，自动切换、按 Key 计量 · Free-tier LLM aggregator gateway: dozens of providers' free tiers behind one OpenAI-compatible endpoint with smart routing and per-key usage tracking | MIT |
+| [onlook](https://github.com/onlook-dev/onlook)（★28,128） | [lsv5853/onlook](https://github.com/lsv5853/onlook) | AI 优先的可视化设计开发工具：边画界面边出代码 · AI-first visual design-and-code tool: draw the UI, get the code | Apache-2.0 |
+| [design.md](https://github.com/google-labs-code/design.md)（★29,298） | [lsv5853/design.md](https://github.com/lsv5853/design.md) | 给编程智能体的视觉规范：用 DESIGN.md 描述品牌视觉，AI 按规范写界面 · A visual-identity spec format for coding agents: describe the brand in DESIGN.md and let AI build on-spec UIs | Apache-2.0 |
+| [openpencil](https://github.com/ZSeven-W/openpencil)（★7,420） | [lsv5853/openpencil](https://github.com/lsv5853/openpencil) | 开源 AI 原生矢量设计工具：支持多人实时协作 · Open-source AI-native vector design tool with real-time multi-user collaboration | MIT |
+| [presenton](https://github.com/presenton/presenton)（★12,124） | [lsv5853/presenton](https://github.com/lsv5853/presenton) | 开源 AI 演示文稿生成器：Gamma/Canva 的免费平替，可自托管 · Open-source AI presentation generator and API, a free self-hostable Gamma/Canva alternative | Apache-2.0 |
+| [CanvasAnvil](https://github.com/CodingFeng101/CanvasAnvil)（★251） | [lsv5853/CanvasAnvil](https://github.com/lsv5853/CanvasAnvil) | 开源 AI 图解生成器：无限画布流程图，自托管的 drawio 平替 · Open-source AI diagram maker and flowchart generator on an infinite canvas, a self-hosted draw.io alternative | MIT |
+| [codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill)（★8,342） | [lsv5853/codex-ppt-skill](https://github.com/lsv5853/codex-ppt-skill) | Codex 的 PPT 生成技能：GPT-Image-2 出图做图片型 PPT · Codex skill that generates image-based PowerPoint decks with GPT-Image-2 | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -446,6 +453,9 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [cc-switch](https://github.com/farion1231/cc-switch)（★158,494） | [lsv5853/cc-switch](https://github.com/lsv5853/cc-switch) | 跨平台桌面助手：一处切换管理 Claude Code、Codex、OpenCode 等多个 AI 编程助手 · Cross-platform desktop all-in-one assistant for Claude Code, Codex, OpenCode and more AI coding CLIs | MIT |
 | [CopilotForXcode](https://github.com/github/CopilotForXcode)（★6,410） | [lsv5853/CopilotForXcode](https://github.com/lsv5853/CopilotForXcode) | Xcode 上的 AI 编程助手：GitHub Copilot 官方 Xcode 扩展 · GitHub Copilot for Xcode: official AI coding assistant for Xcode | MIT |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec)（★76,179） | [lsv5853/OpenSpec](https://github.com/lsv5853/OpenSpec) | 规格驱动开发工具：让 AI 编程助手按规范写代码 · Spec-driven development (SDD) for AI coding assistants | MIT |
+| [yft-design](https://github.com/dromara/yft-design)（★1,683） | [lsv5853/yft-design](https://github.com/lsv5853/yft-design) | 开源在线设计工具：稿定设计开源版，海报、封面自助做 · Open-source online design tool, an open Gaoding Design clone for posters and covers | MIT |
+| [magicui](https://github.com/magicuidesign/magicui)（★23,821） | [lsv5853/magicui](https://github.com/lsv5853/magicui) | 动画 UI 组件库：复制粘贴即用的动效组件 · Animated UI component library: copy-paste motion components for design engineers | MIT |
+| [tabler](https://github.com/tabler/tabler)（★42,174） | [lsv5853/tabler](https://github.com/lsv5853/tabler) | 开源管理后台 UI 套件：100+ 页面、6500+ 图标 · Free open-source admin dashboard UI kit on Bootstrap: 100+ pages, 6,500+ icons | MIT |
 
 ## 短视频 · Short Video
 
