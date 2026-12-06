@@ -488,6 +488,8 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio)（★84,573） | [lsv5853/VoiceStudio](https://github.com/lsv5853/VoiceStudio) | AI 语音工作台（配音） · AI voice studio (TTS/dubbing) | AGPL-3.0 |
 | [Concat](https://github.com/jub0t/Concat)（★11,499） | [lsv5853/Concat](https://github.com/lsv5853/Concat) | 本地优先的剪映平替 · Local-first CapCut alternative | AGPL-3.0 |
 | [autoclip](https://github.com/zhouxiaoka/autoclip)（★9,874） | [lsv5853/autoclip](https://github.com/lsv5853/autoclip) | 一个链接一键出片的 AI 视频剪辑（长视频自动剪短视频，带字幕封面发布文案） · One link, one click: AI video clipping tool turning long videos into shorts with subtitles, covers and captions | MIT |
+| [brag](https://github.com/latent-spaces/brag)（★23,278） | [lsv5853/brag](https://github.com/lsv5853/brag) | 一键把做好的项目变成短视频：给编程智能体用的出片技能，发布推广不用再剪片 · Turn a finished project into a short launch video with one command: an agent skill for coding agents | MIT |
+| [printfilm](https://github.com/yi1108/printfilm)（★7,093） | [lsv5853/printfilm](https://github.com/lsv5853/printfilm) | AI 短视频营销与 AI 短剧创作平台：把故事做成能播的片子 · AI short-video marketing and AI short-drama creation platform: turn stories into watchable videos | MIT |
 
 ## 多媒体 · Multimedia
 
@@ -598,3 +600,6 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [TwitchLink](https://github.com/devhotteok/TwitchLink)（★718） | [lsv5853/TwitchLink](https://github.com/lsv5853/TwitchLink) | Twitch 直播/录播/切片下载录制，图形界面 · Twitch stream, VOD and clip downloader/recorder (GUI) | MIT |
 | [MyTube](https://github.com/franklioxygen/MyTube)（★1,305） | [lsv5853/MyTube](https://github.com/lsv5853/MyTube) | 自托管 YouTube/B 站/Twitch 下载与播放：订阅自动下、Docker 部署、内置 Cloudflare Tunnel · Self-hosted video downloader and media library: channel subscriptions and auto-downloads for YouTube, Bilibili, Twitch | MIT |
 | [BiliDownloader](https://github.com/Majjcom/BiliDownloader)（★942） | [lsv5853/BiliDownloader](https://github.com/lsv5853/BiliDownloader) | 简洁好用的 B 站视频下载器，图形界面 · Simple, easy-to-use Bilibili video downloader (GUI) | MIT |
+| [BiliBiliToolPro](https://github.com/RayWangQvQ/BiliBiliToolPro)（★9,250） | [lsv5853/BiliBiliToolPro](https://github.com/lsv5853/BiliBiliToolPro) | ⚠️需 B 站登录凭据：B 站自动任务工具，支持 Docker、青龙、K8s 部署 · Bilibili auto-task tool with Docker, Qinglong and K8s deployment (needs Bilibili login) | GPL-3.0 |
+| [youtube](https://github.com/kkdai/youtube)（★3,952） | [lsv5853/youtube](https://github.com/lsv5853/youtube) | Go 语言的 YouTube 视频下载库，自己写下载工具可用 · Download YouTube videos in Go: a library for building your own download tools | MIT |
+| [varia](https://github.com/giantpinkrobots/varia)（★1,932） | [lsv5853/varia](https://github.com/lsv5853/varia) | 开源下载管理器：普通下载、BT、视频下载三合一 · Download manager for regular downloads, torrents and videos in one app | MPL-2.0 |
