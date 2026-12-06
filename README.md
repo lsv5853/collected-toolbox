@@ -274,6 +274,8 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [presenton](https://github.com/presenton/presenton)（★12,124） | [lsv5853/presenton](https://github.com/lsv5853/presenton) | 开源 AI 演示文稿生成器：Gamma/Canva 的免费平替，可自托管 · Open-source AI presentation generator and API, a free self-hostable Gamma/Canva alternative | Apache-2.0 |
 | [CanvasAnvil](https://github.com/CodingFeng101/CanvasAnvil)（★251） | [lsv5853/CanvasAnvil](https://github.com/lsv5853/CanvasAnvil) | 开源 AI 图解生成器：无限画布流程图，自托管的 drawio 平替 · Open-source AI diagram maker and flowchart generator on an infinite canvas, a self-hosted draw.io alternative | MIT |
 | [codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill)（★8,342） | [lsv5853/codex-ppt-skill](https://github.com/lsv5853/codex-ppt-skill) | Codex 的 PPT 生成技能：GPT-Image-2 出图做图片型 PPT · Codex skill that generates image-based PowerPoint decks with GPT-Image-2 | MIT |
+| [LobsterAI](https://github.com/netease-youdao/LobsterAI)（★6,236） | [lsv5853/LobsterAI](https://github.com/lsv5853/LobsterAI) | 开源桌面 AI 智能体：能读写文件、操作浏览器与 Office，微信/飞书/钉钉远程指挥 · Open-source local-first desktop AI agent: edits Office docs, drives the browser, controllable from WeChat, WeCom, Feishu, DingTalk and more | MIT |
+| [kirara-ai](https://github.com/lss233/kirara-ai)（★19,336） | [lsv5853/kirara-ai](https://github.com/lsv5853/kirara-ai) | 多平台 AI 聊天机器人框架：QQ、Telegram、企业微信等，支持多种大模型 · DIY multimodal AI chatbot framework for QQ, Telegram, WeCom and more, with many LLM backends (WeChat via official WeCom channel) | AGPL-3.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -466,6 +468,9 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [WeChatAuto.SDK](https://github.com/scottfly189/WeChatAuto.SDK)（★336） | [lsv5853/WeChatAuto.SDK](https://github.com/lsv5853/WeChatAuto.SDK) | 面向 AI 的微信 RPA 开发包：UI 自动化操作真实微信，不注入 · WeChat RPA SDK for AI developers: UI automation drives the real WeChat client, no injection | MIT |
 | [weixin-wechat-wxauto-ocr-xiaoli](https://github.com/wens6515/weixin-wechat-wxauto-ocr-xiaoli)（★34） | [lsv5853/weixin-wechat-wxauto-ocr-xiaoli](https://github.com/lsv5853/weixin-wechat-wxauto-ocr-xiaoli) | 微信 PC 4.x AI 机器人：纯视觉 OCR 通道，自动回复与图片识别 · WeChat PC 4.x AI bot on a pure visual OCR channel (no UIA/CDP/database): auto-reply, image and file recognition, voice sending | MIT |
 | [wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent)（★257） | [lsv5853/wechat-notify-agent](https://github.com/lsv5853/wechat-notify-agent) | 企业微信推送网关：AI 任务跑完一条 HTTP 把结果推到个人微信 · Self-hosted WeCom push gateway: one HTTP call sends AI-agent results to personal WeChat via the official enterprise WeChat channel | MIT |
+| [heimdallr](https://github.com/LeslieLeung/heimdallr)（★815） | [lsv5853/heimdallr](https://github.com/lsv5853/heimdallr) | 轻量通知网关：聚合多种推送渠道，Serverless 部署近零成本 · A very lightweight notification gateway aggregating many push channels, serverless-deployed at near-zero cost | GPL-3.0 |
+| [dingtalk-workspace-cli](https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli)（★4,226） | [lsv5853/dingtalk-workspace-cli](https://github.com/lsv5853/dingtalk-workspace-cli) | 钉钉官方命令行工具：人和 AI 智能体都能用的钉钉全套能力 · DingTalk's official open-source cross-platform CLI, built for humans and AI agents | Apache-2.0 |
+| [my-nas](https://github.com/chenqi92/my-nas)（★70） | [lsv5853/my-nas](https://github.com/lsv5853/my-nas) | NAS 媒体海报墙：把各盘视频、音乐、照片集中展示播放 · NAS media poster wall: gather videos, music and photos from NAS/WebDAV/SMB into one browsable wall on Windows, macOS, iOS and Android | MIT |
 
 ## 短视频 · Short Video
 
