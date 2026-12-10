@@ -296,6 +296,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [LightAgent](https://github.com/wanxingai/LightAgent)（★1,256） | [lsv5853/LightAgent](https://github.com/lsv5853/LightAgent) | 轻量 Python 智能体框架：兼容 OpenAI 接口，带工具、记忆与护栏 · Lightweight Python framework for OpenAI-compatible agents with tools, memory, guardrails, tracing and multi-agent collaboration | Apache-2.0 |
 | [Browser4](https://github.com/platonai/Browser4)（★1,201） | [lsv5853/Browser4](https://github.com/lsv5853/Browser4) | 一个智能体驾驭全部浏览器：智能提取、集群与协程 · AI agent to drive browsers: intelligent extraction and large-scale web automation | Apache-2.0 |
 | [codegraph](https://github.com/colbymchenry/codegraph)（★79,944） | [lsv5853/codegraph](https://github.com/lsv5853/codegraph) | 预索引的代码知识图谱：代码一改自动同步，供 Claude Code 等编程智能体查 · Pre-indexed code knowledge graph for Claude Code, Codex, Cursor and other coding agents | MIT |
+| [web-llm](https://github.com/mlc-ai/web-llm)（★19,460） | [lsv5853/web-llm](https://github.com/lsv5853/web-llm) | 浏览器里跑大模型：WebGPU 本地推理，不用装客户端 · High-performance in-browser LLM inference engine (WebGPU) | Apache-2.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -493,6 +494,15 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [my-nas](https://github.com/chenqi92/my-nas)（★71） | [lsv5853/my-nas](https://github.com/lsv5853/my-nas) | NAS 媒体海报墙：把各盘视频、音乐、照片集中展示播放 · NAS media poster wall: gather videos, music and photos from NAS/WebDAV/SMB into one browsable wall on Windows, macOS, iOS and Android | MIT |
 | [rulego](https://github.com/rulego/rulego)（★1,647） | [lsv5853/rulego](https://github.com/lsv5853/rulego) | 轻量高性能规则引擎：组件编排、流程自动化 · Lightweight, high-performance embedded rule-engine framework for Go: component and workflow orchestration | Apache-2.0 |
 | [bat](https://github.com/sharkdp/bat)（★61,914） | [lsv5853/bat](https://github.com/lsv5853/bat) | 带翅膀的 cat：语法高亮的代码查看器，终端必备 · A cat clone with syntax highlighting and Git integration | Apache-2.0 |
+| [herdr](https://github.com/herdrdev/herdr)（★55,115） | [lsv5853/herdr](https://github.com/lsv5853/herdr) | 编程智能体的运行时：给 AI 代理一个安家的地方 · The runtime coding agents live on | Apache-2.0 |
+| [cli](https://github.com/cli/cli)（★47,641） | [lsv5853/cli](https://github.com/lsv5853/cli) | GitHub 官方命令行：终端里管仓库、PR、Issue · GitHub's official command line tool | MIT |
+| [zellij](https://github.com/zellij-org/zellij)（★36,687） | [lsv5853/zellij](https://github.com/lsv5853/zellij) | 终端工作区：多窗格、多会话，开箱即用 · Terminal workspace with batteries included | MIT |
+| [openapi-generator](https://github.com/OpenAPITools/openapi-generator)（★26,900） | [lsv5853/openapi-generator](https://github.com/lsv5853/openapi-generator) | OpenAPI 生成器：接口文档自动生成 SDK、服务端桩与文档 · Generate API clients, server stubs and docs from OpenAPI specs | Apache-2.0 |
+| [jsdoc](https://github.com/jsdoc/jsdoc)（★15,477） | [lsv5853/jsdoc](https://github.com/lsv5853/jsdoc) | JavaScript API 文档生成器 · API documentation generator for JavaScript | Apache-2.0 |
+| [onefetch](https://github.com/o2sh/onefetch)（★12,102） | [lsv5853/onefetch](https://github.com/lsv5853/onefetch) | 命令行 Git 信息展示：仓库概况一目了然 · Command-line Git information tool | MIT |
+| [testcafe](https://github.com/DevExpress/testcafe)（★9,894） | [lsv5853/testcafe](https://github.com/lsv5853/testcafe) | 端到端 Web 自动化测试：Node.js 写测试 · Automated end-to-end web testing for Node.js | MIT |
+| [Heimdall](https://github.com/linuxserver/Heimdall)（★9,440） | [lsv5853/Heimdall](https://github.com/lsv5853/Heimdall) | 家庭服务器应用面板：NAS 服务入口统一管理 · Application dashboard and launcher for home servers | MIT |
+| [dashboard-icons](https://github.com/homarr-labs/dashboard-icons)（★9,238） | [lsv5853/dashboard-icons](https://github.com/lsv5853/dashboard-icons) | 仪表盘图标库：3400+ 图标，附 Claude Code MCP 服务 · 3,400+ curated dashboard icons plus an MCP server | Apache-2.0 |
 
 ## 短视频 · Short Video
 
