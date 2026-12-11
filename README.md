@@ -297,6 +297,9 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [Browser4](https://github.com/platonai/Browser4)（★1,201） | [lsv5853/Browser4](https://github.com/lsv5853/Browser4) | 一个智能体驾驭全部浏览器：智能提取、集群与协程 · AI agent to drive browsers: intelligent extraction and large-scale web automation | Apache-2.0 |
 | [codegraph](https://github.com/colbymchenry/codegraph)（★79,944） | [lsv5853/codegraph](https://github.com/lsv5853/codegraph) | 预索引的代码知识图谱：代码一改自动同步，供 Claude Code 等编程智能体查 · Pre-indexed code knowledge graph for Claude Code, Codex, Cursor and other coding agents | MIT |
 | [web-llm](https://github.com/mlc-ai/web-llm)（★19,460） | [lsv5853/web-llm](https://github.com/lsv5853/web-llm) | 浏览器里跑大模型：WebGPU 本地推理，不用装客户端 · High-performance in-browser LLM inference engine (WebGPU) | Apache-2.0 |
+| [uzu](https://github.com/trymirai/uzu)（★3,626） | [lsv5853/uzu](https://github.com/lsv5853/uzu) | 高性能推理引擎：为 AI 模型加速推理 · High-performance inference engine for AI models | MIT |
+| [spiceai](https://github.com/spiceai/spiceai)（★3,147） | [lsv5853/spiceai](https://github.com/lsv5853/spiceai) | 实时数据＋LLM 推理引擎：SQL 查询、搜索与推理一体 · Real-time analytics node: SQL query, search and LLM inference in Rust | Apache-2.0 |
+| [tokenspeed](https://github.com/lightseekorg/tokenspeed)（★3,048） | [lsv5853/tokenspeed](https://github.com/lsv5853/tokenspeed) | 极速 LLM 推理引擎：Token 生成速度对标 · Speed-of-light LLM inference engine | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -503,6 +506,13 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [testcafe](https://github.com/DevExpress/testcafe)（★9,894） | [lsv5853/testcafe](https://github.com/lsv5853/testcafe) | 端到端 Web 自动化测试：Node.js 写测试 · Automated end-to-end web testing for Node.js | MIT |
 | [Heimdall](https://github.com/linuxserver/Heimdall)（★9,440） | [lsv5853/Heimdall](https://github.com/lsv5853/Heimdall) | 家庭服务器应用面板：NAS 服务入口统一管理 · Application dashboard and launcher for home servers | MIT |
 | [dashboard-icons](https://github.com/homarr-labs/dashboard-icons)（★9,238） | [lsv5853/dashboard-icons](https://github.com/lsv5853/dashboard-icons) | 仪表盘图标库：3400+ 图标，附 Claude Code MCP 服务 · 3,400+ curated dashboard icons plus an MCP server | Apache-2.0 |
+| [release-it](https://github.com/release-it/release-it)（★9,088） | [lsv5853/release-it](https://github.com/lsv5853/release-it) | 发版自动化：版本号、Changelog、发布一条龙 · Automate versioning and package publishing | MIT |
+| [DevOps-Bash-tools](https://github.com/HariSekhon/DevOps-Bash-tools)（★8,456） | [lsv5853/DevOps-Bash-tools](https://github.com/lsv5853/DevOps-Bash-tools) | 1200+ DevOps Bash 脚本：云、容器、数据库运维现成脚本 · 1200+ DevOps Bash scripts for cloud, containers and databases | MIT |
+| [Backlog.md](https://github.com/MrLesk/Backlog.md)（★7,685） | [lsv5853/Backlog.md](https://github.com/lsv5853/Backlog.md) | 人与 AI 智能体在 Git 里协作：任务管理工具 · Manage human + AI-agent collaboration in a git ecosystem | MIT |
+| [tuios](https://github.com/Gaurav-Gosain/tuios)（★6,960） | [lsv5853/tuios](https://github.com/lsv5853/tuios) | 终端窗口管理器：为编程智能体设计，平铺窗格＋会话保持 · Terminal window manager built for coding agents | MIT |
+| [zensical](https://github.com/zensical/zensical)（★6,398） | [lsv5853/zensical](https://github.com/lsv5853/zensical) | 现代静态站点生成器：MkDocs 团队新作，文档站利器 · Modern static site generator by the Material for MkDocs team | MIT |
+| [dashdot](https://github.com/MauriceNino/dashdot)（★3,758） | [lsv5853/dashdot](https://github.com/lsv5853/dashdot) | 简洁现代的服务器仪表盘：小服务器监控 · Simple, modern server dashboard for small private servers | MIT |
+| [vtm](https://github.com/directvt/vtm)（★3,386） | [lsv5853/vtm](https://github.com/lsv5853/vtm) | 纯文本桌面环境：终端里的桌面 · Text-based desktop environment for the terminal | MIT |
 
 ## 短视频 · Short Video
 
