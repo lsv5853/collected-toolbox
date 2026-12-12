@@ -300,6 +300,9 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [uzu](https://github.com/trymirai/uzu)（★3,626） | [lsv5853/uzu](https://github.com/lsv5853/uzu) | 高性能推理引擎：为 AI 模型加速推理 · High-performance inference engine for AI models | MIT |
 | [spiceai](https://github.com/spiceai/spiceai)（★3,147） | [lsv5853/spiceai](https://github.com/lsv5853/spiceai) | 实时数据＋LLM 推理引擎：SQL 查询、搜索与推理一体 · Real-time analytics node: SQL query, search and LLM inference in Rust | Apache-2.0 |
 | [tokenspeed](https://github.com/lightseekorg/tokenspeed)（★3,048） | [lsv5853/tokenspeed](https://github.com/lsv5853/tokenspeed) | 极速 LLM 推理引擎：Token 生成速度对标 · Speed-of-light LLM inference engine | MIT |
+| [TensorFold](https://github.com/ashhart/TensorFold)（★2,730） | [lsv5853/TensorFold](https://github.com/lsv5853/TensorFold) | LLM 推理引擎：支持 Metal、CUDA、Vulkan，Mac 也能加速 · LLM inference engine for Metal, CUDA and Vulkan | Apache-2.0 |
+| [conduit](https://github.com/cogwheel0/conduit)（★2,610） | [lsv5853/conduit](https://github.com/lsv5853/conduit) | 手机端 Open WebUI 客户端：iOS/Android 直连 Ollama 与本地模型 · Native iOS/Android client for Open WebUI, Ollama and OpenAI-compatible APIs | GPL-3.0 |
+| [claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video)（★2,428） | [lsv5853/claude-real-video](https://github.com/lsv5853/claude-real-video) | 让 Claude 真看视频：场景感知抽帧＋字幕转录，本地跑 · Let Claude watch videos: scene-aware frames + transcript, runs locally | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -513,6 +516,13 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [zensical](https://github.com/zensical/zensical)（★6,398） | [lsv5853/zensical](https://github.com/lsv5853/zensical) | 现代静态站点生成器：MkDocs 团队新作，文档站利器 · Modern static site generator by the Material for MkDocs team | MIT |
 | [dashdot](https://github.com/MauriceNino/dashdot)（★3,758） | [lsv5853/dashdot](https://github.com/lsv5853/dashdot) | 简洁现代的服务器仪表盘：小服务器监控 · Simple, modern server dashboard for small private servers | MIT |
 | [vtm](https://github.com/directvt/vtm)（★3,386） | [lsv5853/vtm](https://github.com/lsv5853/vtm) | 纯文本桌面环境：终端里的桌面 · Text-based desktop environment for the terminal | MIT |
+| [readme-ai](https://github.com/eli64s/readme-ai)（★3,017） | [lsv5853/readme-ai](https://github.com/lsv5853/readme-ai) | AI 生成 README：仓库说明自动写 · AI-powered README file generator | MIT |
+| [Tracearr](https://github.com/connorgallopo/Tracearr)（★2,780） | [lsv5853/Tracearr](https://github.com/lsv5853/Tracearr) | Plex/Jellyfin/Emby 实时监控：看谁在看、播什么、防账号共享 · Real-time monitoring for Plex, Jellyfin and Emby servers | AGPL-3.0 |
+| [muxy](https://github.com/muxy-app/muxy)（★2,407） | [lsv5853/muxy](https://github.com/lsv5853/muxy) | 轻量省内存的终端复用器 · Lightweight, memory-efficient terminal multiplexer | Apache-2.0 |
+| [rune](https://github.com/unstablebuild/rune)（★1,874） | [lsv5853/rune](https://github.com/lsv5853/rune) | GPU 加速的 IDE＋终端复用器：自动与手动编程都顺手 · Fast GPU-accelerated IDE and terminal multiplexer | GPL-3.0 |
+| [VaultS3](https://github.com/Kodiqa-Solutions/VaultS3)（★1,749） | [lsv5853/VaultS3](https://github.com/lsv5853/VaultS3) | 轻量 S3 兼容对象存储：单文件、低内存、自带面板、可加密 · Lightweight S3-compatible object storage server, single binary | AGPL-3.0 |
+| [homedroid](https://github.com/sudiptacmd/homedroid)（★3,056） | [lsv5853/homedroid](https://github.com/lsv5853/homedroid) | 旧安卓手机变家庭服务器：SSH、建站、Jellyfin 转码、Immich 一体 · Turn an old Android phone into a home server | GPL-3.0 |
+| [cronboard](https://github.com/antoniorodr/cronboard)（★1,483） | [lsv5853/cronboard](https://github.com/lsv5853/cronboard) | 终端里的 cron 任务面板：本地与服务器定时任务统一管 · Terminal dashboard for managing cron jobs locally and on servers | Apache-2.0 |
 
 ## 短视频 · Short Video
 
