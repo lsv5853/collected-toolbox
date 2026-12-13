@@ -303,6 +303,9 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [TensorFold](https://github.com/ashhart/TensorFold)（★2,730） | [lsv5853/TensorFold](https://github.com/lsv5853/TensorFold) | LLM 推理引擎：支持 Metal、CUDA、Vulkan，Mac 也能加速 · LLM inference engine for Metal, CUDA and Vulkan | Apache-2.0 |
 | [conduit](https://github.com/cogwheel0/conduit)（★2,610） | [lsv5853/conduit](https://github.com/lsv5853/conduit) | 手机端 Open WebUI 客户端：iOS/Android 直连 Ollama 与本地模型 · Native iOS/Android client for Open WebUI, Ollama and OpenAI-compatible APIs | GPL-3.0 |
 | [claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video)（★2,428） | [lsv5853/claude-real-video](https://github.com/lsv5853/claude-real-video) | 让 Claude 真看视频：场景感知抽帧＋字幕转录，本地跑 · Let Claude watch videos: scene-aware frames + transcript, runs locally | MIT |
+| [knowledge-rag](https://github.com/lyonzin/knowledge-rag)（★318） | [lsv5853/knowledge-rag](https://github.com/lsv5853/knowledge-rag) | 本地 RAG 服务器：Claude Code/Cursor 的知识库，混合检索＋重排 · Local RAG server for Claude Code/Cursor: hybrid search with reranking, MCP tools | MIT |
+| [emperor-agent](https://github.com/TheSyart/emperor-agent)（★229） | [lsv5853/emperor-agent](https://github.com/lsv5853/emperor-agent) | ⚠️需自备 LLM API Key 或本地模型：本地 AI 智能体＋WebUI，多模型、带记忆与 Token 统计 · Local AI agent with WebUI: multi-provider LLMs, tools, skills, memory | MIT |
+| [happy](https://github.com/slopus/happy)（★25,068） | [lsv5853/happy](https://github.com/lsv5853/happy) | ⚠️需已有 Claude/Codex/Grok 订阅：一个应用里编排多个编程智能体 · Orchestrate Claude, Codex and Grok agents in one app (reuses paid subscriptions you already have) | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -523,6 +526,13 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [VaultS3](https://github.com/Kodiqa-Solutions/VaultS3)（★1,749） | [lsv5853/VaultS3](https://github.com/lsv5853/VaultS3) | 轻量 S3 兼容对象存储：单文件、低内存、自带面板、可加密 · Lightweight S3-compatible object storage server, single binary | AGPL-3.0 |
 | [homedroid](https://github.com/sudiptacmd/homedroid)（★3,056） | [lsv5853/homedroid](https://github.com/lsv5853/homedroid) | 旧安卓手机变家庭服务器：SSH、建站、Jellyfin 转码、Immich 一体 · Turn an old Android phone into a home server | GPL-3.0 |
 | [cronboard](https://github.com/antoniorodr/cronboard)（★1,483） | [lsv5853/cronboard](https://github.com/lsv5853/cronboard) | 终端里的 cron 任务面板：本地与服务器定时任务统一管 · Terminal dashboard for managing cron jobs locally and on servers | Apache-2.0 |
+| [tavern](https://github.com/taverntesting/tavern)（★1,169） | [lsv5853/tavern](https://github.com/lsv5853/tavern) | API 自动化测试：YAML 写用例，Pytest 插件 · Automated testing of RESTful APIs with simple YAML syntax | MIT |
+| [desec-stack](https://github.com/desec-io/desec-stack)（★720） | [lsv5853/desec-stack](https://github.com/lsv5853/desec-stack) | 免费安全 DNS 托管服务的后端：自建 DNS 托管 · Backbone of the deSEC free secure DNS hosting service | MIT |
+| [claude-night-market](https://github.com/athola/claude-night-market)（★359） | [lsv5853/claude-night-market](https://github.com/lsv5853/claude-night-market) | 23 个 Claude Code 插件：TDD、Git/PR、代码评审、文档一条龙 · 23 Claude Code plugins: TDD, git/PR workflows, code review and docs | MIT |
+| [aardvark-dns](https://github.com/containers/aardvark-dns)（★305） | [lsv5853/aardvark-dns](https://github.com/lsv5853/aardvark-dns) | 容器权威 DNS：Podman 容器域名解析 · Authoritative DNS server for container records | Apache-2.0 |
+| [mcp-server-synology](https://github.com/atom2ueki/mcp-server-synology)（★276） | [lsv5853/mcp-server-synology](https://github.com/lsv5853/mcp-server-synology) | 群晖 NAS 的 MCP 服务器：AI 直接管 NAS 文件、下载与系统 · MCP server for Synology NAS: AI manages files, downloads and system | MIT |
+| [jt-ipam](https://github.com/jasoncheng7115/jt-ipam)（★141） | [lsv5853/jt-ipam](https://github.com/lsv5853/jt-ipam) | 自建 IP 地址管理：家用网络 IP 规划 · Self-hosted, integration-focused IPAM | AGPL-3.0 |
+| [nginx-proxy-manager-Bash-API](https://github.com/Erreur32/nginx-proxy-manager-Bash-API)（★103） | [lsv5853/nginx-proxy-manager-Bash-API](https://github.com/lsv5853/nginx-proxy-manager-Bash-API) | Nginx Proxy Manager 的 Bash 命令行：管反代、证书与权限 · Bash CLI for Nginx Proxy Manager | MIT |
 
 ## 短视频 · Short Video
 
