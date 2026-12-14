@@ -306,6 +306,8 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [knowledge-rag](https://github.com/lyonzin/knowledge-rag)（★318） | [lsv5853/knowledge-rag](https://github.com/lsv5853/knowledge-rag) | 本地 RAG 服务器：Claude Code/Cursor 的知识库，混合检索＋重排 · Local RAG server for Claude Code/Cursor: hybrid search with reranking, MCP tools | MIT |
 | [emperor-agent](https://github.com/TheSyart/emperor-agent)（★229） | [lsv5853/emperor-agent](https://github.com/lsv5853/emperor-agent) | ⚠️需自备 LLM API Key 或本地模型：本地 AI 智能体＋WebUI，多模型、带记忆与 Token 统计 · Local AI agent with WebUI: multi-provider LLMs, tools, skills, memory | MIT |
 | [happy](https://github.com/slopus/happy)（★25,068） | [lsv5853/happy](https://github.com/lsv5853/happy) | ⚠️需已有 Claude/Codex/Grok 订阅：一个应用里编排多个编程智能体 · Orchestrate Claude, Codex and Grok agents in one app (reuses paid subscriptions you already have) | MIT |
+| [llm-gateway](https://github.com/mnfst/llm-gateway)（★7,705） | [lsv5853/llm-gateway](https://github.com/lsv5853/llm-gateway) | 开源 LLM 网关：多模型统一接入、路由与管理 · Open-source LLM gateway: route and manage multiple models behind one API | MIT |
+| [affectui](https://github.com/flohoeller/affectui)（★1,457） | [lsv5853/affectui](https://github.com/lsv5853/affectui) | 给 AI 智能体用的 UI 组件：智能体树、工具调用、轨迹与审批 · React components for what AI agents do: agent trees, tool calls, traces, handoffs and approvals | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -533,6 +535,14 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [mcp-server-synology](https://github.com/atom2ueki/mcp-server-synology)（★276） | [lsv5853/mcp-server-synology](https://github.com/lsv5853/mcp-server-synology) | 群晖 NAS 的 MCP 服务器：AI 直接管 NAS 文件、下载与系统 · MCP server for Synology NAS: AI manages files, downloads and system | MIT |
 | [jt-ipam](https://github.com/jasoncheng7115/jt-ipam)（★141） | [lsv5853/jt-ipam](https://github.com/lsv5853/jt-ipam) | 自建 IP 地址管理：家用网络 IP 规划 · Self-hosted, integration-focused IPAM | AGPL-3.0 |
 | [nginx-proxy-manager-Bash-API](https://github.com/Erreur32/nginx-proxy-manager-Bash-API)（★103） | [lsv5853/nginx-proxy-manager-Bash-API](https://github.com/lsv5853/nginx-proxy-manager-Bash-API) | Nginx Proxy Manager 的 Bash 命令行：管反代、证书与权限 · Bash CLI for Nginx Proxy Manager | MIT |
+| [Wallos](https://github.com/ellite/Wallos)（★8,989） | [lsv5853/Wallos](https://github.com/lsv5853/Wallos) | 自建订阅账单管家：可视化每月订阅开销、管预算 · Self-hostable personal subscription tracker: visualize recurring costs and budgets | GPL-3.0 |
+| [new-term-radar](https://github.com/zhuyansen/new-term-radar)（★2,286） | [lsv5853/new-term-radar](https://github.com/lsv5853/new-term-radar) | 新词雷达：每天捕捉 X/HF/GitHub 上的新 AI 术语、模型与仓库 · Daily radar for new AI terms, models and repos, spotted before keyword tools list them | MIT |
+| [ui-components](https://github.com/starc007/ui-components)（★2,161） | [lsv5853/ui-components](https://github.com/lsv5853/ui-components) | 免费动效组件：React/Next.js/React Native 通用 · Free animated React / Next.js / React Native components | MIT |
+| [smoothui](https://github.com/educlopez/smoothui)（★1,107） | [lsv5853/smoothui](https://github.com/lsv5853/smoothui) | 带顺滑动效的精美 React 组件（Tailwind＋shadcn/ui＋Motion） · Beautifully designed React components with smooth animations (Tailwind, shadcn/ui, Motion) | MIT |
+| [yamada-ui](https://github.com/yamada-ui/yamada-ui)（★1,032） | [lsv5853/yamada-ui](https://github.com/lsv5853/yamada-ui) | React UI 组件库（Emotion 构建） · React UI component library built with Emotion | MIT |
+| [bag-ui](https://github.com/anelkabag/bag-ui)（★582） | [lsv5853/bag-ui](https://github.com/lsv5853/bag-ui) | shadcn/ui 组件注册表：现成组件、区块、模板与动效 · shadcn/ui registry with production-ready components, blocks, templates and animations | MIT |
+| [loading-ui](https://github.com/turbostarter/loading-ui)（★563） | [lsv5853/loading-ui](https://github.com/lsv5853/loading-ui) | 加载动效合集：各类 spinner 与加载动画 · Spinners, loaders and loading animations for modern web apps | MIT |
+| [kaletacms](https://github.com/phprs-cms/kaletacms)（★124） | [lsv5853/kaletacms](https://github.com/lsv5853/kaletacms) | 开源 CMS：可视化建站＋Claude 经 MCP 接入 · Open-source CMS for business sites with a visual page builder and Claude over MCP | GPL-2.0 |
 
 ## 短视频 · Short Video
 
