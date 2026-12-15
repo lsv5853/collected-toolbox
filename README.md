@@ -308,6 +308,12 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [happy](https://github.com/slopus/happy)（★25,068） | [lsv5853/happy](https://github.com/lsv5853/happy) | ⚠️需已有 Claude/Codex/Grok 订阅：一个应用里编排多个编程智能体 · Orchestrate Claude, Codex and Grok agents in one app (reuses paid subscriptions you already have) | MIT |
 | [llm-gateway](https://github.com/mnfst/llm-gateway)（★7,705） | [lsv5853/llm-gateway](https://github.com/lsv5853/llm-gateway) | 开源 LLM 网关：多模型统一接入、路由与管理 · Open-source LLM gateway: route and manage multiple models behind one API | MIT |
 | [affectui](https://github.com/flohoeller/affectui)（★1,457） | [lsv5853/affectui](https://github.com/lsv5853/affectui) | 给 AI 智能体用的 UI 组件：智能体树、工具调用、轨迹与审批 · React components for what AI agents do: agent trees, tool calls, traces, handoffs and approvals | MIT |
+| [octop-gateway](https://github.com/TencentCloud/octop-gateway)（★112） | [lsv5853/octop-gateway](https://github.com/lsv5853/octop-gateway) | 多平台 IM 通道桥：一个接口接飞书/钉钉/QQ/WeCom/微信 iLink 等，供 AI 智能体收发消息 · Multi-platform IM channel bridge for AI agents and bots (Feishu, DingTalk, QQ, WeCom, WeChat iLink, Telegram, Discord) | MIT |
+| [conductor](https://github.com/conductor-oss/conductor)（★32,589） | [lsv5853/conductor](https://github.com/lsv5853/conductor) | Netflix 出品的持久化工作流与智能体编排引擎：流程断了能续跑 · Netflix's durable workflow and agent orchestration engine: workflows resume after failure | Apache-2.0 |
+| [kestra](https://github.com/kestra-io/kestra)（★30,530） | [lsv5853/kestra](https://github.com/lsv5853/kestra) | 开源工作流编排平台：YAML 声明式，事件驱动，覆盖数据与 AI 智能体 · Open-source workflow orchestration platform: declarative YAML, event-driven, for data and AI agents | Apache-2.0 |
+| [txtai](https://github.com/neuml/txtai)（★13,845） | [lsv5853/txtai](https://github.com/lsv5853/txtai) | All-in-one AI 框架：语义搜索、LLM 编排与 RAG 工作流 · All-in-one AI framework: semantic search, LLM orchestration and RAG workflows | Apache-2.0 |
+| [astron-agent](https://github.com/iflytek/astron-agent)（★8,954） | [lsv5853/astron-agent](https://github.com/lsv5853/astron-agent) | 科大讯飞的企业级智能体工作流平台：可商用的超级智能体搭建 · iFlytek's enterprise-grade agentic workflow platform for building commercial SuperAgents | Apache-2.0 |
+| [codex-host](https://github.com/BytePioneer-AI/codex-host)（★4,146） | [lsv5853/codex-host](https://github.com/lsv5853/codex-host) | ⚠️需自备 LLM API Key：Codex 风格的多智能体编程图形界面，跨机协作 · Needs your own LLM API key: Codex-style multi-agent coding GUI with cross-machine collaboration | LGPL-3.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -543,6 +549,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [bag-ui](https://github.com/anelkabag/bag-ui)（★582） | [lsv5853/bag-ui](https://github.com/lsv5853/bag-ui) | shadcn/ui 组件注册表：现成组件、区块、模板与动效 · shadcn/ui registry with production-ready components, blocks, templates and animations | MIT |
 | [loading-ui](https://github.com/turbostarter/loading-ui)（★563） | [lsv5853/loading-ui](https://github.com/lsv5853/loading-ui) | 加载动效合集：各类 spinner 与加载动画 · Spinners, loaders and loading animations for modern web apps | MIT |
 | [kaletacms](https://github.com/phprs-cms/kaletacms)（★124） | [lsv5853/kaletacms](https://github.com/lsv5853/kaletacms) | 开源 CMS：可视化建站＋Claude 经 MCP 接入 · Open-source CMS for business sites with a visual page builder and Claude over MCP | GPL-2.0 |
+| [privchat](https://github.com/privchat/privchat)（★32） | [lsv5853/privchat](https://github.com/lsv5853/privchat) | 自建即时通讯平台（Rust）：高性能聊天服务器＋SDK，可自托管 · Self-hosted instant messaging platform in Rust (TCP/WebSocket/QUIC), a Telegram alternative | Apache-2.0 |
 
 ## 短视频 · Short Video
 
@@ -562,6 +569,8 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [autoclip](https://github.com/zhouxiaoka/autoclip)（★9,874） | [lsv5853/autoclip](https://github.com/lsv5853/autoclip) | 一个链接一键出片的 AI 视频剪辑（长视频自动剪短视频，带字幕封面发布文案） · One link, one click: AI video clipping tool turning long videos into shorts with subtitles, covers and captions | MIT |
 | [brag](https://github.com/latent-spaces/brag)（★23,547） | [lsv5853/brag](https://github.com/lsv5853/brag) | 一键把做好的项目变成短视频：给编程智能体用的出片技能，发布推广不用再剪片 · Turn a finished project into a short launch video with one command: an agent skill for coding agents | MIT |
 | [printfilm](https://github.com/yi1108/printfilm)（★7,083） | [lsv5853/printfilm](https://github.com/lsv5853/printfilm) | AI 短视频营销与 AI 短剧创作平台：把故事做成能播的片子 · AI short-video marketing and AI short-drama creation platform: turn stories into watchable videos | MIT |
+| [PeakCut](https://github.com/haziqahmedqasmi/PeakCut)（★2,336） | [lsv5853/PeakCut](https://github.com/lsv5853/PeakCut) | ⚠️需自备 AI Key：长视频/直播一键切成带字幕的 9:16 短视频，可自托管 · Needs your own AI key: turn long videos and live streams into captioned 9:16 clips, self-hostable | MIT |
+| [MioSub](https://github.com/corvo007/MioSub)（★852） | [lsv5853/MioSub](https://github.com/lsv5853/MioSub) | 一站式全自动字幕生成：下载、转录、翻译、压制全流程零人工 · One-stop fully automated subtitle generation: download, transcribe, translate and hardcode with zero manual work | AGPL-3.0 |
 
 ## 多媒体 · Multimedia
 
@@ -683,3 +692,4 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [nexonic-download-manager](https://github.com/nexonic-technologies/nexonic-download-manager)（★243） | [lsv5853/nexonic-download-manager](https://github.com/lsv5853/nexonic-download-manager) | 开源下载管理器：一键下载某账号的全部照片与视频（Instagram、TikTok、Facebook），支持断点续传与定时 · Download manager for macOS, Windows, Linux and Android: download a whole Instagram, TikTok or Facebook profile's photos and videos in one click, with resume and scheduler | MIT |
 | [arcdlp](https://github.com/archisvaze/arcdlp)（★225） | [lsv5853/arcdlp](https://github.com/lsv5853/arcdlp) | 简单好用的 yt-dlp 图形界面：视频、播放列表、频道、MP3 一键下载 · A simple yt-dlp GUI: download videos, playlists, channels and MP3 from YouTube, Instagram, X, TikTok and 1,000+ sites | MIT |
 | [VideoDownloadBot](https://github.com/Borodutch/VideoDownloadBot)（★147） | [lsv5853/VideoDownloadBot](https://github.com/lsv5853/VideoDownloadBot) | ⚠️自托管需 Telegram Bot Token：Telegram 视频下载机器人源码，贴链接即回视频（最大 2GB） · Telegram video-download bot: send a link, get the video back (up to 2 GB); self-hosting needs a Telegram bot token | MIT |
+| [Arroxy](https://github.com/Arroxy/Arroxy)（★948） | [lsv5853/Arroxy](https://github.com/lsv5853/Arroxy) | 免费开源下载器：YouTube 及 2000+ 站点，最高 8K HDR，支持 Shorts 与播放列表 · Free open-source downloader: YouTube and 2,000+ sites, up to 8K HDR, Shorts and playlists | GPL-3.0 |
