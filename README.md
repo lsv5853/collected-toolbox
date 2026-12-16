@@ -40,7 +40,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [v2rayN](https://github.com/2dust/v2rayN)（★118,902） | [lsv5853/v2rayN](https://github.com/lsv5853/v2rayN) | Windows 代理客户端 · Windows proxy client | GPL-3.0 |
 | [mihomo](https://github.com/MetaCubeX/mihomo)（★35,132） | [lsv5853/mihomo](https://github.com/lsv5853/mihomo) | Clash 系代理内核 · Clash-family proxy core | MIT |
 | [EasyTier](https://github.com/EasyTier/EasyTier)（★14,255） | [lsv5853/EasyTier](https://github.com/lsv5853/EasyTier) | 去中心化异地组网 · Decentralized mesh VPN | LGPL-3.0 |
-| [FlClash](https://github.com/chen08209/FlClash)（★57,657） | [lsv5853/FlClash](https://github.com/lsv5853/FlClash) | 全平台 Clash 客户端 · Cross-platform Clash client | GPL-3.0 |
+| [FlClash](https://github.com/concord-net/FlClash)（★57,657） | [lsv5853/FlClash](https://github.com/lsv5853/FlClash) | 全平台 Clash 客户端 · Cross-platform Clash client | GPL-3.0 |
 | [frp](https://github.com/fatedier/frp)（★110,095） | [lsv5853/frp](https://github.com/lsv5853/frp) | 内网穿透 · NAT traversal / reverse proxy | Apache-2.0 |
 | [tailscale](https://github.com/tailscale/tailscale)（★39,794） | [lsv5853/tailscale](https://github.com/lsv5853/tailscale) | Tailscale 官方客户端：最简单的 WireGuard 组网（在用） · Official Tailscale client: the easiest WireGuard mesh VPN (in use) | BSD-3-Clause |
 | [gluetun](https://github.com/passteque/gluetun)（★16,225） | [lsv5853/gluetun](https://github.com/lsv5853/gluetun) | 轻量 Docker 里的 VPN 客户端：多家 VPN 提供商、OpenVPN/WireGuard、DNS over TLS · Thin Docker VPN client for multiple providers: OpenVPN/WireGuard, DNS over TLS, built-in proxies | MIT |
@@ -314,6 +314,10 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [txtai](https://github.com/neuml/txtai)（★13,845） | [lsv5853/txtai](https://github.com/lsv5853/txtai) | All-in-one AI 框架：语义搜索、LLM 编排与 RAG 工作流 · All-in-one AI framework: semantic search, LLM orchestration and RAG workflows | Apache-2.0 |
 | [astron-agent](https://github.com/iflytek/astron-agent)（★8,954） | [lsv5853/astron-agent](https://github.com/lsv5853/astron-agent) | 科大讯飞的企业级智能体工作流平台：可商用的超级智能体搭建 · iFlytek's enterprise-grade agentic workflow platform for building commercial SuperAgents | Apache-2.0 |
 | [codex-host](https://github.com/BytePioneer-AI/codex-host)（★4,146） | [lsv5853/codex-host](https://github.com/lsv5853/codex-host) | ⚠️需自备 LLM API Key：Codex 风格的多智能体编程图形界面，跨机协作 · Needs your own LLM API key: Codex-style multi-agent coding GUI with cross-machine collaboration | LGPL-3.0 |
+| [local-rag](https://github.com/jonfairbanks/local-rag)（★767） | [lsv5853/local-rag](https://github.com/lsv5853/local-rag) | 纯本地 RAG：用开源大模型建知识库，数据不出内网 · Fully local RAG: build a knowledge base with open-source LLMs, data never leaves your network | GPL-3.0 |
+| [agentos](https://github.com/framerslab/agentos)（★698） | [lsv5853/agentos](https://github.com/lsv5853/agentos) | TypeScript 智能体框架：长期记忆、多智能体编排、RAG、语音 · TypeScript AI agent framework: long-term memory, multi-agent orchestration, RAG, guardrails and voice | Apache-2.0 |
+| [soundbox](https://github.com/mirli-ai/soundbox)（★355） | [lsv5853/soundbox](https://github.com/lsv5853/soundbox) | 免费开源的 ElevenLabs/Suno 平替：AI 音效、配乐、TTS 与声音克隆，跑开源模型 · Free open-source ElevenLabs/Suno alternative: AI sound effects, music, TTS and voice cloning with open-weight models | MIT |
+| [magec](https://github.com/achetronic/magec)（★115） | [lsv5853/magec](https://github.com/lsv5853/magec) | 多智能体 AI 平台：语音/文字控制、可视化工作流、接 Telegram/Discord/Slack · Multi-agent AI platform: voice and text control, visual workflows, Telegram, Discord and Slack integrations | Apache-2.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -550,6 +554,8 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [loading-ui](https://github.com/turbostarter/loading-ui)（★563） | [lsv5853/loading-ui](https://github.com/lsv5853/loading-ui) | 加载动效合集：各类 spinner 与加载动画 · Spinners, loaders and loading animations for modern web apps | MIT |
 | [kaletacms](https://github.com/phprs-cms/kaletacms)（★124） | [lsv5853/kaletacms](https://github.com/lsv5853/kaletacms) | 开源 CMS：可视化建站＋Claude 经 MCP 接入 · Open-source CMS for business sites with a visual page builder and Claude over MCP | GPL-2.0 |
 | [privchat](https://github.com/privchat/privchat)（★32） | [lsv5853/privchat](https://github.com/lsv5853/privchat) | 自建即时通讯平台（Rust）：高性能聊天服务器＋SDK，可自托管 · Self-hosted instant messaging platform in Rust (TCP/WebSocket/QUIC), a Telegram alternative | Apache-2.0 |
+| [streamlit](https://github.com/streamlit/streamlit)（★46,796） | [lsv5853/streamlit](https://github.com/lsv5853/streamlit) | 数据应用框架：Python 快速做数据看板与 AI 应用界面 · Data app framework: build data dashboards and AI app UIs quickly in Python | Apache-2.0 |
+| [AdminLTE](https://github.com/ColorlibHQ/AdminLTE)（★45,719） | [lsv5853/AdminLTE](https://github.com/lsv5853/AdminLTE) | 免费后台管理模板：Bootstrap 5 仪表盘界面 · Free admin dashboard template based on Bootstrap 5 | MIT |
 
 ## 短视频 · Short Video
 
@@ -571,6 +577,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [printfilm](https://github.com/yi1108/printfilm)（★7,083） | [lsv5853/printfilm](https://github.com/lsv5853/printfilm) | AI 短视频营销与 AI 短剧创作平台：把故事做成能播的片子 · AI short-video marketing and AI short-drama creation platform: turn stories into watchable videos | MIT |
 | [PeakCut](https://github.com/haziqahmedqasmi/PeakCut)（★2,336） | [lsv5853/PeakCut](https://github.com/lsv5853/PeakCut) | ⚠️需自备 AI Key：长视频/直播一键切成带字幕的 9:16 短视频，可自托管 · Needs your own AI key: turn long videos and live streams into captioned 9:16 clips, self-hostable | MIT |
 | [MioSub](https://github.com/corvo007/MioSub)（★852） | [lsv5853/MioSub](https://github.com/lsv5853/MioSub) | 一站式全自动字幕生成：下载、转录、翻译、压制全流程零人工 · One-stop fully automated subtitle generation: download, transcribe, translate and hardcode with zero manual work | AGPL-3.0 |
+| [claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills)（★808） | [lsv5853/claude-shorts-skills](https://github.com/lsv5853/claude-shorts-skills) | Claude Code 技能包：把电脑变成动画工作室，做 3D 卡通故事短视频 · Claude Code skill pack: turn your PC into an animation studio for 3D cartoon story Shorts | MIT |
 
 ## 多媒体 · Multimedia
 
@@ -693,3 +700,6 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [arcdlp](https://github.com/archisvaze/arcdlp)（★225） | [lsv5853/arcdlp](https://github.com/lsv5853/arcdlp) | 简单好用的 yt-dlp 图形界面：视频、播放列表、频道、MP3 一键下载 · A simple yt-dlp GUI: download videos, playlists, channels and MP3 from YouTube, Instagram, X, TikTok and 1,000+ sites | MIT |
 | [VideoDownloadBot](https://github.com/Borodutch/VideoDownloadBot)（★147） | [lsv5853/VideoDownloadBot](https://github.com/lsv5853/VideoDownloadBot) | ⚠️自托管需 Telegram Bot Token：Telegram 视频下载机器人源码，贴链接即回视频（最大 2GB） · Telegram video-download bot: send a link, get the video back (up to 2 GB); self-hosting needs a Telegram bot token | MIT |
 | [Arroxy](https://github.com/Arroxy/Arroxy)（★948） | [lsv5853/Arroxy](https://github.com/lsv5853/Arroxy) | 免费开源下载器：YouTube 及 2000+ 站点，最高 8K HDR，支持 Shorts 与播放列表 · Free open-source downloader: YouTube and 2,000+ sites, up to 8K HDR, Shorts and playlists | GPL-3.0 |
+| [Maglev](https://github.com/Kaos599/Maglev)（★997） | [lsv5853/Maglev](https://github.com/lsv5853/Maglev) | 安卓全能下载器：种子、下载管理、视频下载三合一，存 YouTube/Instagram/X 视频 · All-in-one Android downloader: torrents, download manager and video downloader; save YouTube, Instagram and X videos | GPL-3.0 |
+| [streamget](https://github.com/ihmily/streamget)（★292） | [lsv5853/streamget](https://github.com/lsv5853/streamget) | 多平台直播流解析库：Python 拿直播源 · Multi-platform live stream parser library for Python | MIT |
+| [btch-downloader](https://github.com/hostinger-bot/btch-downloader)（★91） | [lsv5853/btch-downloader](https://github.com/lsv5853/btch-downloader) | 轻量下载 SDK：Instagram/TikTok/YouTube 等多平台视频图片音频 · Lightweight download SDK: video, image and audio from Instagram, TikTok, YouTube and more | MIT |
