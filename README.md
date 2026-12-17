@@ -318,6 +318,12 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [agentos](https://github.com/framerslab/agentos)（★698） | [lsv5853/agentos](https://github.com/lsv5853/agentos) | TypeScript 智能体框架：长期记忆、多智能体编排、RAG、语音 · TypeScript AI agent framework: long-term memory, multi-agent orchestration, RAG, guardrails and voice | Apache-2.0 |
 | [soundbox](https://github.com/mirli-ai/soundbox)（★355） | [lsv5853/soundbox](https://github.com/lsv5853/soundbox) | 免费开源的 ElevenLabs/Suno 平替：AI 音效、配乐、TTS 与声音克隆，跑开源模型 · Free open-source ElevenLabs/Suno alternative: AI sound effects, music, TTS and voice cloning with open-weight models | MIT |
 | [magec](https://github.com/achetronic/magec)（★115） | [lsv5853/magec](https://github.com/lsv5853/magec) | 多智能体 AI 平台：语音/文字控制、可视化工作流、接 Telegram/Discord/Slack · Multi-agent AI platform: voice and text control, visual workflows, Telegram, Discord and Slack integrations | Apache-2.0 |
+| [deepagents](https://github.com/langchain-ai/deepagents)（★32,071） | [lsv5853/deepagents](https://github.com/lsv5853/deepagents) | LangChain 的智能体框架：开箱即用的 agent harness · LangChain's batteries-included agent harness | MIT |
+| [voyager](https://github.com/voyager-crew/voyager)（★20,973） | [lsv5853/voyager](https://github.com/lsv5853/voyager) | AI 网页增强套件：Gemini/Claude/ChatGPT 提示词管理 · Enhancement suite and prompt manager for Gemini, Claude, ChatGPT and DeepSeek | GPL-3.0 |
+| [magnitude](https://github.com/magnitudedev/magnitude)（★21,655） | [lsv5853/magnitude](https://github.com/lsv5853/magnitude) | 本地推理引擎：模型摊到 GPU/内存/SSD，普通 Mac 也能跑大模型 · Local inference engine spreading models across GPU, RAM and SSD so everyday Macs run big models | Apache-2.0 |
+| [mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm)（★6,025） | [lsv5853/mlx-vlm](https://github.com/lsv5853/mlx-vlm) | Mac MLX 视觉语言模型推理与微调 · MLX inference and fine-tuning of vision-language models on Mac | MIT |
+| [agent-deck](https://github.com/asheshgoplani/agent-deck)（★1,411） | [lsv5853/agent-deck](https://github.com/lsv5853/agent-deck) | 编程智能体终端会话管理器：Claude/Gemini/OpenCode/Codex 一屏管 · Terminal session manager for AI coding agents: Claude, Gemini, OpenCode, Codex in one TUI | MIT |
+| [maclocal-api](https://github.com/scouzi1966/maclocal-api)（★356） | [lsv5853/maclocal-api](https://github.com/lsv5853/maclocal-api) | Mac 本地模型聚合 API：Apple Foundation 与 MLX 模型统一出口 · Mac local-model aggregation API: Apple Foundation and MLX models behind one endpoint | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -556,6 +562,10 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [privchat](https://github.com/privchat/privchat)（★32） | [lsv5853/privchat](https://github.com/lsv5853/privchat) | 自建即时通讯平台（Rust）：高性能聊天服务器＋SDK，可自托管 · Self-hosted instant messaging platform in Rust (TCP/WebSocket/QUIC), a Telegram alternative | Apache-2.0 |
 | [streamlit](https://github.com/streamlit/streamlit)（★46,796） | [lsv5853/streamlit](https://github.com/lsv5853/streamlit) | 数据应用框架：Python 快速做数据看板与 AI 应用界面 · Data app framework: build data dashboards and AI app UIs quickly in Python | Apache-2.0 |
 | [AdminLTE](https://github.com/ColorlibHQ/AdminLTE)（★45,719） | [lsv5853/AdminLTE](https://github.com/lsv5853/AdminLTE) | 免费后台管理模板：Bootstrap 5 仪表盘界面 · Free admin dashboard template based on Bootstrap 5 | MIT |
+| [nnn](https://github.com/jarun/nnn)（★22,184） | [lsv5853/nnn](https://github.com/lsv5853/nnn) | 终端文件管理器：轻快、键盘驱动 · Terminal file manager: light, fast, keyboard-driven | BSD-2-Clause |
+| [xplr](https://github.com/sayanarijit/xplr)（★4,866） | [lsv5853/xplr](https://github.com/lsv5853/xplr) | 可 hack 的终端文件浏览器：极简快速 · Hackable, minimal, fast TUI file explorer | MIT |
+| [rustic](https://github.com/rustic-rs/rustic)（★3,532） | [lsv5853/rustic](https://github.com/lsv5853/rustic) | 加密去重备份：Rust 实现，restic 兼容路线 · Fast, encrypted, deduplicated backups powered by Rust | Apache-2.0 |
+| [webssh](https://github.com/bifrost0x/webssh)（★365） | [lsv5853/webssh](https://github.com/lsv5853/webssh) | 自建 Web SSH/SFTP 工作区：家庭实验室远程管理 · Self-hosted Web SSH/SFTP workspace for homelabs | Apache-2.0 |
 
 ## 短视频 · Short Video
 
