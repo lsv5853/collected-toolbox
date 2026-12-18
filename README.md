@@ -45,6 +45,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [tailscale](https://github.com/tailscale/tailscale)（★39,794） | [lsv5853/tailscale](https://github.com/lsv5853/tailscale) | Tailscale 官方客户端：最简单的 WireGuard 组网（在用） · Official Tailscale client: the easiest WireGuard mesh VPN (in use) | BSD-3-Clause |
 | [gluetun](https://github.com/passteque/gluetun)（★16,225） | [lsv5853/gluetun](https://github.com/lsv5853/gluetun) | 轻量 Docker 里的 VPN 客户端：多家 VPN 提供商、OpenVPN/WireGuard、DNS over TLS · Thin Docker VPN client for multiple providers: OpenVPN/WireGuard, DNS over TLS, built-in proxies | MIT |
 | [v2rayNG](https://github.com/2dust/v2rayNG)（★66,934） | [lsv5853/v2rayNG](https://github.com/lsv5853/v2rayNG) | 安卓端 V2Ray 客户端：支持 Xray 与 v2fly 内核 · V2Ray client for Android, supports Xray and v2fly cores | GPL-3.0 |
+| [subconverter-ng](https://github.com/Jungley8/subconverter-ng)（★66） | [lsv5853/subconverter-ng](https://github.com/lsv5853/subconverter-ng) | 订阅转换工具 Go 重写：全协议矩阵，输出 Clash/Sing-box/小火箭等 · Subscription converter rewritten in Go: full protocol matrix, outputs Clash, Sing-box, Shadowrocket and more | GPL-3.0 |
 
 ## AI · AI Tools
 
@@ -324,6 +325,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm)（★6,025） | [lsv5853/mlx-vlm](https://github.com/lsv5853/mlx-vlm) | Mac MLX 视觉语言模型推理与微调 · MLX inference and fine-tuning of vision-language models on Mac | MIT |
 | [agent-deck](https://github.com/asheshgoplani/agent-deck)（★1,411） | [lsv5853/agent-deck](https://github.com/lsv5853/agent-deck) | 编程智能体终端会话管理器：Claude/Gemini/OpenCode/Codex 一屏管 · Terminal session manager for AI coding agents: Claude, Gemini, OpenCode, Codex in one TUI | MIT |
 | [maclocal-api](https://github.com/scouzi1966/maclocal-api)（★356） | [lsv5853/maclocal-api](https://github.com/lsv5853/maclocal-api) | Mac 本地模型聚合 API：Apple Foundation 与 MLX 模型统一出口 · Mac local-model aggregation API: Apple Foundation and MLX models behind one endpoint | MIT |
+| [starai](https://github.com/starai-platform/starai)（★73） | [lsv5853/starai](https://github.com/lsv5853/starai) | ⚠️需自备模型 API Key：AI 模型聚合平台，OpenAI 兼容接口＋管理后台 · Needs your own model API keys: AI model aggregation platform with OpenAI-compatible API and admin dashboard | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -566,6 +568,14 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [xplr](https://github.com/sayanarijit/xplr)（★4,866） | [lsv5853/xplr](https://github.com/lsv5853/xplr) | 可 hack 的终端文件浏览器：极简快速 · Hackable, minimal, fast TUI file explorer | MIT |
 | [rustic](https://github.com/rustic-rs/rustic)（★3,532） | [lsv5853/rustic](https://github.com/lsv5853/rustic) | 加密去重备份：Rust 实现，restic 兼容路线 · Fast, encrypted, deduplicated backups powered by Rust | Apache-2.0 |
 | [webssh](https://github.com/bifrost0x/webssh)（★365） | [lsv5853/webssh](https://github.com/lsv5853/webssh) | 自建 Web SSH/SFTP 工作区：家庭实验室远程管理 · Self-hosted Web SSH/SFTP workspace for homelabs | Apache-2.0 |
+| [Tagr](https://github.com/suitux/Tagr)（★279） | [lsv5853/Tagr](https://github.com/lsv5853/Tagr) | 自建音乐库管理：浏览、播放、编辑音频元数据 · Self-hosted music library manager: browse, play and edit audio metadata | AGPL-3.0 |
+| [Telegram-Archive](https://github.com/GeiserX/Telegram-Archive)（★272） | [lsv5853/Telegram-Archive](https://github.com/lsv5853/Telegram-Archive) | ⚠️需 Telegram 登录凭据：自动增量备份聊天记录，本地网页查看 · Needs Telegram login credentials: automated incremental chat backups with a local web viewer | GPL-3.0 |
+| [relay-panel](https://github.com/MoeShinX/relay-panel)（★241） | [lsv5853/relay-panel](https://github.com/lsv5853/relay-panel) | 自建 TCP/UDP 转发管理面板：中继节点、配额与流量统计 · Self-hosted TCP/UDP forwarding panel with relay nodes, quotas and traffic stats | Apache-2.0 |
+| [restoid](https://github.com/hddq/restoid)（★260） | [lsv5853/restoid](https://github.com/lsv5853/restoid) | 安卓加密去重备份：基于 restic · Encrypted, deduplicated Android backup powered by restic | GPL-3.0 |
+| [termide](https://github.com/termide/termide)（★201） | [lsv5853/termide](https://github.com/lsv5853/termide) | 全能终端工作区：编辑器、文件管理、终端、Git、数据库一体 · All-in-one terminal workspace: editor, file manager, terminal, git and database viewer | MIT |
+| [soba](https://github.com/jonhadfield/soba)（★182） | [lsv5853/soba](https://github.com/lsv5853/soba) | Git 仓库自动加密备份：GitHub/GitLab 等多平台 · Automated encrypted Git repository backups from GitHub, GitLab and more | MIT |
+| [uchiyomi](https://github.com/AngeloSha/uchiyomi)（★137） | [lsv5853/uchiyomi](https://github.com/lsv5853/uchiyomi) | 自建漫画服务器：阅读与下载，Komga/Kavita 类 · Self-hosted manga server, reader and downloader, Komga/Kavita style | MPL-2.0 |
+| [torsher](https://github.com/torsher-app/torsher)（★108） | [lsv5853/torsher](https://github.com/lsv5853/torsher) | 家庭影院一体容器：边下边播、自动追新集 · Home cinema in one container: play while downloading, new episodes arrive automatically | AGPL-3.0 |
 
 ## 短视频 · Short Video
 
