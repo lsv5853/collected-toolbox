@@ -576,6 +576,16 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [soba](https://github.com/jonhadfield/soba)（★182） | [lsv5853/soba](https://github.com/lsv5853/soba) | Git 仓库自动加密备份：GitHub/GitLab 等多平台 · Automated encrypted Git repository backups from GitHub, GitLab and more | MIT |
 | [uchiyomi](https://github.com/AngeloSha/uchiyomi)（★137） | [lsv5853/uchiyomi](https://github.com/lsv5853/uchiyomi) | 自建漫画服务器：阅读与下载，Komga/Kavita 类 · Self-hosted manga server, reader and downloader, Komga/Kavita style | MPL-2.0 |
 | [torsher](https://github.com/torsher-app/torsher)（★108） | [lsv5853/torsher](https://github.com/lsv5853/torsher) | 家庭影院一体容器：边下边播、自动追新集 · Home cinema in one container: play while downloading, new episodes arrive automatically | AGPL-3.0 |
+| [git-graph-plus](https://github.com/the0807/git-graph-plus)（★133） | [lsv5853/git-graph-plus](https://github.com/lsv5853/git-graph-plus) | VS Code Git 可视化：提交历史与分支管理 · VS Code Git visualization: commit history and branch management | Apache-2.0 |
+| [gitlogue](https://github.com/unhappychoice/gitlogue)（★5,313） | [lsv5853/gitlogue](https://github.com/lsv5853/gitlogue) | 终端 Git 提交回放：把历史演成动画故事 · Cinematic Git commit replay for the terminal | ISC |
+| [ant-design](https://github.com/ant-design/ant-design)（★100,666） | [lsv5853/ant-design](https://github.com/lsv5853/ant-design) | 企业级 React UI 组件库：后台与中台界面基石，嘉禾/口袋 AI 管理端可直接用 · Enterprise React UI library: admin and dashboard interfaces | MIT |
+| [heroui](https://github.com/heroui-inc/heroui)（★31,458） | [lsv5853/heroui](https://github.com/lsv5853/heroui) | 现代 React UI 库（原 NextUI）：漂亮快速，做产品官网与应用界面 · Modern React UI library (formerly NextUI) | Apache-2.0 |
+| [element-plus](https://github.com/element-plus/element-plus)（★27,901） | [lsv5853/element-plus](https://github.com/lsv5853/element-plus) | Vue 3 UI 组件库：国内后台项目主流选择 · Vue 3 UI component library for admin projects | MIT |
+| [vant](https://github.com/youzan/vant)（★24,431） | [lsv5853/vant](https://github.com/lsv5853/vant) | 移动端 Vue UI 库：有赞出品，微信 H5/小程序风格页面利器 · Mobile Vue UI library by Youzan for H5 and mini-program style pages | MIT |
+| [design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers)（★67,617） | [lsv5853/design-resources-for-developers](https://github.com/lsv5853/design-resources-for-developers) | 设计资源大全：图库、模板、CSS 框架、UI 库清单，做封面与页面找素材 · Curated design resources: stock photos, templates, CSS frameworks and UI libraries | MIT |
+| [blocksuite](https://github.com/toeverything/blocksuite)（★6,134） | [lsv5853/blocksuite](https://github.com/lsv5853/blocksuite) | 块编辑器技术栈：AFFiNE 同源，做协作文档/笔记编辑器 · Block editor toolkit from AFFiNE for collaborative docs and notes | MPL-2.0 |
+| [blockly](https://github.com/RaspberryPiFoundation/blockly)（★13,643） | [lsv5853/blockly](https://github.com/lsv5853/blockly) | 可视化积木编程编辑器：给孩子与中老年学员做编程入门课 · Visual block programming editor for coding lessons | Apache-2.0 |
+| [p5.js-web-editor](https://github.com/processing/p5.js-web-editor)（★1,726） | [lsv5853/p5.js-web-editor](https://github.com/lsv5853/p5.js-web-editor) | p5.js 在线编辑器：创意编程教学，课程演示与学员练习 · p5.js online editor for creative coding teaching | LGPL-2.1 |
 
 ## 短视频 · Short Video
 
