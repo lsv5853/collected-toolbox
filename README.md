@@ -586,6 +586,16 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [blocksuite](https://github.com/toeverything/blocksuite)（★6,134） | [lsv5853/blocksuite](https://github.com/lsv5853/blocksuite) | 块编辑器技术栈：AFFiNE 同源，做协作文档/笔记编辑器 · Block editor toolkit from AFFiNE for collaborative docs and notes | MPL-2.0 |
 | [blockly](https://github.com/RaspberryPiFoundation/blockly)（★13,643） | [lsv5853/blockly](https://github.com/lsv5853/blockly) | 可视化积木编程编辑器：给孩子与中老年学员做编程入门课 · Visual block programming editor for coding lessons | Apache-2.0 |
 | [p5.js-web-editor](https://github.com/processing/p5.js-web-editor)（★1,726） | [lsv5853/p5.js-web-editor](https://github.com/lsv5853/p5.js-web-editor) | p5.js 在线编辑器：创意编程教学，课程演示与学员练习 · p5.js online editor for creative coding teaching | LGPL-2.1 |
+| [Horizon](https://github.com/Thysrael/Horizon)（★16,086） | [lsv5853/Horizon](https://github.com/lsv5853/Horizon) | AI 新闻雷达：中英双语每日简报，舆情与选题监控 · AI news radar generating daily briefings in English and Chinese | MIT |
+| [eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills)（★1,758） | [lsv5853/eCommerce-Skills](https://github.com/lsv5853/eCommerce-Skills) | 电商智能体技能集：选品、营销、供应链与经营分析 · E-commerce agent skills: product research, marketing and operations | MIT |
+| [sealeap-amazon-skills](https://github.com/xjli360/sealeap-amazon-skills)（★498） | [lsv5853/sealeap-amazon-skills](https://github.com/lsv5853/sealeap-amazon-skills) | 亚马逊运营技能集：选品、Listing、广告与库存 · Amazon seller skills: research, listings, ads and inventory | MIT |
+| [douyin-api](https://github.com/justoneapi-labs/douyin-api)（★144） | [lsv5853/douyin-api](https://github.com/lsv5853/douyin-api) | ⚠️需 API 凭据：抖音 API 接口与爬虫示例，短视频数据采集参考 · Needs API credentials: Douyin API and crawler examples | MIT |
+| [CoreShop](https://github.com/jianweie/CoreShop)（★1,444） | [lsv5853/CoreShop](https://github.com/lsv5853/CoreShop) | 小程序商城系统：Uni-App 一套代码发微信小程序/H5/App，营销功能齐全 · Mini-program mall system: one Uni-App codebase for WeChat, H5 and apps | Apache-2.0 |
+| [laravel-licensing](https://github.com/masterix21/laravel-licensing)（★179） | [lsv5853/laravel-licensing](https://github.com/lsv5853/laravel-licensing) | 软件授权包：离线验证、席位管理与密钥轮换，卖技能包/软件收钱用 · Software licensing package: offline verification, seats and key rotation | MIT |
+| [OpenSEO](https://github.com/TahaHachana/OpenSEO)（★396） | [lsv5853/OpenSEO](https://github.com/lsv5853/OpenSEO) | 桌面 SEO 检查器：输网址出报告，Rust+Tauri · Desktop SEO checker: enter a URL, get a report (Rust + Tauri) | Apache-2.0 |
+| [linkinator](https://github.com/JustinBeckwith/linkinator)（★1,300） | [lsv5853/linkinator](https://github.com/lsv5853/linkinator) | 死链检查器：爬网站与文档验证链接，公众号/独立站巡检 · Broken link checker crawling sites and docs | MIT |
+| [nuxt-link-checker](https://github.com/harlan-zw/nuxt-link-checker)（★102） | [lsv5853/nuxt-link-checker](https://github.com/lsv5853/nuxt-link-checker) | Nuxt SEO 链接检查：自动发现并修复链接问题 · Nuxt SEO link checker that finds and fixes link issues | MIT |
+| [SmsForwarder](https://github.com/pppscn/SmsForwarder)（★29,711） | [lsv5853/SmsForwarder](https://github.com/lsv5853/SmsForwarder) | 短信转发器：安卓短信/来电/通知转发到企业微信/飞书/钉钉/Bark 等多通道 · Forward Android SMS, calls and notifications to WeCom, Feishu, DingTalk, Bark and more | BSD-2-Clause |
 
 ## 短视频 · Short Video
 
