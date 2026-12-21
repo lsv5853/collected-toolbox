@@ -326,6 +326,8 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [agent-deck](https://github.com/asheshgoplani/agent-deck)（★1,411） | [lsv5853/agent-deck](https://github.com/lsv5853/agent-deck) | 编程智能体终端会话管理器：Claude/Gemini/OpenCode/Codex 一屏管 · Terminal session manager for AI coding agents: Claude, Gemini, OpenCode, Codex in one TUI | MIT |
 | [maclocal-api](https://github.com/scouzi1966/maclocal-api)（★356） | [lsv5853/maclocal-api](https://github.com/lsv5853/maclocal-api) | Mac 本地模型聚合 API：Apple Foundation 与 MLX 模型统一出口 · Mac local-model aggregation API: Apple Foundation and MLX models behind one endpoint | MIT |
 | [starai](https://github.com/starai-platform/starai)（★73） | [lsv5853/starai](https://github.com/lsv5853/starai) | ⚠️需自备模型 API Key：AI 模型聚合平台，OpenAI 兼容接口＋管理后台 · Needs your own model API keys: AI model aggregation platform with OpenAI-compatible API and admin dashboard | MIT |
+| [agentmemory](https://github.com/rohitg00/agentmemory)（★31,039） | [lsv5853/agentmemory](https://github.com/lsv5853/agentmemory) | 编程智能体持久记忆：给 Claude Code 等加长期记忆 · Persistent memory for AI coding agents | Apache-2.0 |
+| [agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh)（★22,878） | [lsv5853/agency-agents-zh](https://github.com/lsv5853/agency-agents-zh) | 277 个中文 AI 专家角色库：含小红书/抖音/微信等中国市场智能体 · 277 ready-to-use Chinese AI expert roles incl. Xiaohongshu/Douyin/WeChat agents | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -596,6 +598,14 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [linkinator](https://github.com/JustinBeckwith/linkinator)（★1,300） | [lsv5853/linkinator](https://github.com/lsv5853/linkinator) | 死链检查器：爬网站与文档验证链接，公众号/独立站巡检 · Broken link checker crawling sites and docs | MIT |
 | [nuxt-link-checker](https://github.com/harlan-zw/nuxt-link-checker)（★102） | [lsv5853/nuxt-link-checker](https://github.com/lsv5853/nuxt-link-checker) | Nuxt SEO 链接检查：自动发现并修复链接问题 · Nuxt SEO link checker that finds and fixes link issues | MIT |
 | [SmsForwarder](https://github.com/pppscn/SmsForwarder)（★29,711） | [lsv5853/SmsForwarder](https://github.com/lsv5853/SmsForwarder) | 短信转发器：安卓短信/来电/通知转发到企业微信/飞书/钉钉/Bark 等多通道 · Forward Android SMS, calls and notifications to WeCom, Feishu, DingTalk, Bark and more | BSD-2-Clause |
+| [Edgechat](https://github.com/aozorae/Edgechat)（★1,533） | [lsv5853/Edgechat](https://github.com/lsv5853/Edgechat) | Cloudflare Worker 聊天系统：实时通信+Telegram 双向桥接+加密，可自部署 · Self-hosted chat on Cloudflare Workers with Telegram bridge and encryption | GPL-3.0 |
+| [AI-Codereview-Gitlab](https://github.com/sunmh207/AI-Codereview-Gitlab)（★1,897） | [lsv5853/AI-Codereview-Gitlab](https://github.com/lsv5853/AI-Codereview-Gitlab) | AI 代码审查：大模型审 GitLab 代码，推送钉钉/企业微信/飞书并生成日报 · AI GitLab code review pushing reports to DingTalk, WeCom and Feishu | Apache-2.0 |
+| [wandao](https://github.com/tllovesxs/wandao)（★1,273） | [lsv5853/wandao](https://github.com/lsv5853/wandao) | ⚠️需各平台登录凭据：多平台知识库 Markdown 导入导出，含微信公众号导出 · Needs platform login credentials: import/export knowledge bases as Markdown, incl. WeChat articles | AGPL-3.0 |
+| [webhook](https://github.com/adnanh/webhook)（★12,280） | [lsv5853/webhook](https://github.com/lsv5853/webhook) | 轻量 webhook 服务器：收到请求就跑 shell 命令，自动化触发器基石 · Lightweight webhook server that runs shell commands on request | MIT |
+| [diun](https://github.com/crazy-max/diun)（★5,187） | [lsv5853/diun](https://github.com/lsv5853/diun) | Docker 镜像更新通知：有新版就推送提醒，NAS 容器维护 · Notifications when a Docker image is updated | MIT |
+| [gitify](https://github.com/gitify-app/gitify)（★5,430） | [lsv5853/gitify](https://github.com/lsv5853/gitify) | 菜单栏 Git 通知：GitHub/GitLab 动态一目了然，Mac/Win/Linux · Git notifications in your menu bar for macOS, Windows and Linux | MIT |
+| [airflow](https://github.com/apache/airflow)（★48,008） | [lsv5853/airflow](https://github.com/lsv5853/airflow) | 工作流编排平台：定时调度与监控数据/AI 流水线，基石项目 · Workflow orchestration platform to author, schedule and monitor pipelines | Apache-2.0 |
+| [d2](https://github.com/d2lang/d2)（★26,276） | [lsv5853/d2](https://github.com/lsv5853/d2) | 图表脚本语言：文本转架构图/流程图，写文档配图 · Diagram scripting language that turns text into diagrams | MPL-2.0 |
 
 ## 短视频 · Short Video
 
