@@ -28,6 +28,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [postiz-cheap](https://github.com/SamurAIGPT/postiz-cheap)（★1,435） | [lsv5853/postiz-cheap](https://github.com/lsv5853/postiz-cheap) | 免费开源的社媒排期工具：AI 写帖、内容日历，8 个平台一键发布，可自托管 · Free open-source social media scheduler with AI post writer and content calendar; publish to 8 platforms, self-hostable | MIT |
 | [postmill-app](https://github.com/postmill-ai/postmill-app)（★353） | [lsv5853/postmill-app](https://github.com/lsv5853/postmill-app) | 开源社媒管理平台：45+ 渠道排期发布，自带 AI 创意套件，可自托管 · Open-source social media management with Creative Suite: design, publish, schedule and engage across 45+ channels | AGPL-3.0 |
 | [poster-design](https://github.com/palxiao/poster-design)（★5,042） | [lsv5853/poster-design](https://github.com/lsv5853/poster-design) | 在线海报设计工具：公众号封面、电商产品图、文章长图都能做 · Online poster designer (Gaoding-style): posters, e-commerce product images, long-form article graphics and WeChat covers | AGPL-3.0 |
+| [brightbean-studio](https://github.com/brightbeanxyz/brightbean-studio)（★2,749） | [lsv5853/brightbean-studio](https://github.com/lsv5853/brightbean-studio) | ⚠️需各平台账号凭据：自托管社媒管理，10+ 平台定时发布 · Needs platform account credentials: self-hostable social media scheduler for 10+ platforms | AGPL-3.0 |
 
 ## 代理 · Proxy & Networking
 
@@ -328,6 +329,11 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [starai](https://github.com/starai-platform/starai)（★73） | [lsv5853/starai](https://github.com/lsv5853/starai) | ⚠️需自备模型 API Key：AI 模型聚合平台，OpenAI 兼容接口＋管理后台 · Needs your own model API keys: AI model aggregation platform with OpenAI-compatible API and admin dashboard | MIT |
 | [agentmemory](https://github.com/rohitg00/agentmemory)（★31,039） | [lsv5853/agentmemory](https://github.com/lsv5853/agentmemory) | 编程智能体持久记忆：给 Claude Code 等加长期记忆 · Persistent memory for AI coding agents | Apache-2.0 |
 | [agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh)（★22,878） | [lsv5853/agency-agents-zh](https://github.com/lsv5853/agency-agents-zh) | 277 个中文 AI 专家角色库：含小红书/抖音/微信等中国市场智能体 · 277 ready-to-use Chinese AI expert roles incl. Xiaohongshu/Douyin/WeChat agents | MIT |
+| [pydantic-ai](https://github.com/pydantic/pydantic-ai)（★21,870） | [lsv5853/pydantic-ai](https://github.com/lsv5853/pydantic-ai) | Python 智能体框架：类型安全、多模型、语音与图像 · Python agent framework: typed, multi-model, voice and image | MIT |
+| [pdf-inspector](https://github.com/firecrawl/pdf-inspector)（★20,451） | [lsv5853/pdf-inspector](https://github.com/lsv5853/pdf-inspector) | PDF 检查分类与文本提取 Rust 库：扫描件/文本件智能分流 · Fast Rust PDF inspection, classification and text extraction | MIT |
+| [rocketride-server](https://github.com/rocketride-org/rocketride-server)（★19,813） | [lsv5853/rocketride-server](https://github.com/lsv5853/rocketride-server) | AI 智能体运行时：C++ 企业级 meta-harness，构建发布持久智能体 · AI meta-harness with enterprise C++ runtime for durable agents | MIT |
+| [Speech](https://github.com/NVIDIA-NeMo/Speech)（★18,864） | [lsv5853/Speech](https://github.com/lsv5853/Speech) | 英伟达语音 AI 框架：语音识别、TTS 与多模态 · NVIDIA speech AI framework: ASR, TTS and multimodal | Apache-2.0 |
+| [MaiBot](https://github.com/Mai-with-u/MaiBot)（★7,264） | [lsv5853/MaiBot](https://github.com/lsv5853/MaiBot) | LLM 智能聊天机器人：拟人化交互的数字生命体 · LLM intelligent chatbot with human-like interaction | GPL-3.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -606,6 +612,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [gitify](https://github.com/gitify-app/gitify)（★5,430） | [lsv5853/gitify](https://github.com/lsv5853/gitify) | 菜单栏 Git 通知：GitHub/GitLab 动态一目了然，Mac/Win/Linux · Git notifications in your menu bar for macOS, Windows and Linux | MIT |
 | [airflow](https://github.com/apache/airflow)（★48,008） | [lsv5853/airflow](https://github.com/lsv5853/airflow) | 工作流编排平台：定时调度与监控数据/AI 流水线，基石项目 · Workflow orchestration platform to author, schedule and monitor pipelines | Apache-2.0 |
 | [d2](https://github.com/d2lang/d2)（★26,276） | [lsv5853/d2](https://github.com/lsv5853/d2) | 图表脚本语言：文本转架构图/流程图，写文档配图 · Diagram scripting language that turns text into diagrams | MPL-2.0 |
+| [browsh](https://github.com/browsh-org/browsh)（★19,148） | [lsv5853/browsh](https://github.com/lsv5853/browsh) | 终端文本浏览器：TTY 里渲染现代网页，远程服务器看网页 · Modern text-based browser rendering to TTY | LGPL-2.1 |
 
 ## 短视频 · Short Video
 
@@ -753,3 +760,6 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [Maglev](https://github.com/Kaos599/Maglev)（★997） | [lsv5853/Maglev](https://github.com/lsv5853/Maglev) | 安卓全能下载器：种子、下载管理、视频下载三合一，存 YouTube/Instagram/X 视频 · All-in-one Android downloader: torrents, download manager and video downloader; save YouTube, Instagram and X videos | GPL-3.0 |
 | [streamget](https://github.com/ihmily/streamget)（★292） | [lsv5853/streamget](https://github.com/lsv5853/streamget) | 多平台直播流解析库：Python 拿直播源 · Multi-platform live stream parser library for Python | MIT |
 | [btch-downloader](https://github.com/hostinger-bot/btch-downloader)（★91） | [lsv5853/btch-downloader](https://github.com/lsv5853/btch-downloader) | 轻量下载 SDK：Instagram/TikTok/YouTube 等多平台视频图片音频 · Lightweight download SDK: video, image and audio from Instagram, TikTok, YouTube and more | MIT |
+| [telegram_media_downloader](https://github.com/tangyoha/telegram_media_downloader)（★5,730） | [lsv5853/telegram_media_downloader](https://github.com/lsv5853/telegram_media_downloader) | ⚠️需 Telegram 登录凭据：电报视频/媒体批量下载，网页看进度 · Needs Telegram login credentials: bulk Telegram media downloader with web progress | MIT |
+| [media-downloader](https://github.com/mhogomchungu/media-downloader)（★5,201） | [lsv5853/media-downloader](https://github.com/lsv5853/media-downloader) | 媒体下载器桌面端：yt-dlp/gallery-dl/lux 等多引擎前端 · Qt front end to yt-dlp, gallery-dl, lux and other downloaders | GPL-2.0 |
+| [mpv-android](https://github.com/mpv-android/mpv-android)（★3,798） | [lsv5853/mpv-android](https://github.com/lsv5853/mpv-android) | 安卓 mpv 播放器：libmpv 内核，本地/网络视频播放 · Android video player based on libmpv | MIT |
