@@ -334,6 +334,10 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [rocketride-server](https://github.com/rocketride-org/rocketride-server)（★19,813） | [lsv5853/rocketride-server](https://github.com/lsv5853/rocketride-server) | AI 智能体运行时：C++ 企业级 meta-harness，构建发布持久智能体 · AI meta-harness with enterprise C++ runtime for durable agents | MIT |
 | [Speech](https://github.com/NVIDIA-NeMo/Speech)（★18,864） | [lsv5853/Speech](https://github.com/lsv5853/Speech) | 英伟达语音 AI 框架：语音识别、TTS 与多模态 · NVIDIA speech AI framework: ASR, TTS and multimodal | Apache-2.0 |
 | [MaiBot](https://github.com/Mai-with-u/MaiBot)（★7,264） | [lsv5853/MaiBot](https://github.com/lsv5853/MaiBot) | LLM 智能聊天机器人：拟人化交互的数字生命体 · LLM intelligent chatbot with human-like interaction | GPL-3.0 |
+| [omnibox](https://github.com/import-ai/omnibox)（★1,601） | [lsv5853/omnibox](https://github.com/lsv5853/omnibox) | 自托管 AI 知识库：收藏网页/视频/PDF/笔记，带引用问答 · Self-hosted AI knowledge base: collect pages, videos, PDFs and notes, chat with citations | Apache-2.0 |
+| [COG-second-brain](https://github.com/huytieu/COG-second-brain)（★1,612） | [lsv5853/COG-second-brain](https://github.com/lsv5853/COG-second-brain) | 自进化第二大脑：35 技能+10 智能体+人脉 CRM · Self-evolving second brain with 35 skills, 10 agents and people CRM | MIT |
+| [shai](https://github.com/ovh/shai)（★641） | [lsv5853/shai](https://github.com/lsv5853/shai) | 终端编程智能体：Rust 实现的结对编程助手 · Terminal coding agent written in Rust | Apache-2.0 |
+| [remote_pi](https://github.com/jacobaraujo7/remote_pi)（★528） | [lsv5853/remote_pi](https://github.com/lsv5853/remote_pi) | 手机远程控制 Pi 编程智能体：扫码配对，离机也能聊 · Control your Pi coding agent from your phone via QR pairing | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -613,6 +617,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [airflow](https://github.com/apache/airflow)（★48,008） | [lsv5853/airflow](https://github.com/lsv5853/airflow) | 工作流编排平台：定时调度与监控数据/AI 流水线，基石项目 · Workflow orchestration platform to author, schedule and monitor pipelines | Apache-2.0 |
 | [d2](https://github.com/d2lang/d2)（★26,276） | [lsv5853/d2](https://github.com/lsv5853/d2) | 图表脚本语言：文本转架构图/流程图，写文档配图 · Diagram scripting language that turns text into diagrams | MPL-2.0 |
 | [browsh](https://github.com/browsh-org/browsh)（★19,148） | [lsv5853/browsh](https://github.com/lsv5853/browsh) | 终端文本浏览器：TTY 里渲染现代网页，远程服务器看网页 · Modern text-based browser rendering to TTY | LGPL-2.1 |
+| [booklore](https://github.com/booklore-app/booklore)（★1,440） | [lsv5853/booklore](https://github.com/lsv5853/booklore) | 自托管电子书库：多用户、智能书架、Kobo/KOReader 同步 · Self-hosted multi-user ebook library with Kobo/KOReader sync | AGPL-3.0 |
 
 ## 短视频 · Short Video
 
@@ -635,6 +640,8 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [PeakCut](https://github.com/haziqahmedqasmi/PeakCut)（★2,336） | [lsv5853/PeakCut](https://github.com/lsv5853/PeakCut) | ⚠️需自备 AI Key：长视频/直播一键切成带字幕的 9:16 短视频，可自托管 · Needs your own AI key: turn long videos and live streams into captioned 9:16 clips, self-hostable | MIT |
 | [MioSub](https://github.com/corvo007/MioSub)（★852） | [lsv5853/MioSub](https://github.com/lsv5853/MioSub) | 一站式全自动字幕生成：下载、转录、翻译、压制全流程零人工 · One-stop fully automated subtitle generation: download, transcribe, translate and hardcode with zero manual work | AGPL-3.0 |
 | [claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills)（★808） | [lsv5853/claude-shorts-skills](https://github.com/lsv5853/claude-shorts-skills) | Claude Code 技能包：把电脑变成动画工作室，做 3D 卡通故事短视频 · Claude Code skill pack: turn your PC into an animation studio for 3D cartoon story Shorts | MIT |
+| [ai-shortVideo-pipeline](https://github.com/myccarl/ai-shortVideo-pipeline)（★849） | [lsv5853/ai-shortVideo-pipeline](https://github.com/lsv5853/ai-shortVideo-pipeline) | AI 短视频生产流水线：多模型故障转移与全栈编排 · End-to-end AI short-video production pipeline with multi-model failover | MIT |
+| [clipify](https://github.com/louisedesadeleer/clipify)（★746） | [lsv5853/clipify](https://github.com/lsv5853/clipify) | Claude Code 技能：长视频自动切竖屏短片并烧字幕 · Claude Code skill turning long videos into vertical social clips with captions | MIT |
 
 ## 多媒体 · Multimedia
 
@@ -763,3 +770,6 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [telegram_media_downloader](https://github.com/tangyoha/telegram_media_downloader)（★5,730） | [lsv5853/telegram_media_downloader](https://github.com/lsv5853/telegram_media_downloader) | ⚠️需 Telegram 登录凭据：电报视频/媒体批量下载，网页看进度 · Needs Telegram login credentials: bulk Telegram media downloader with web progress | MIT |
 | [media-downloader](https://github.com/mhogomchungu/media-downloader)（★5,201） | [lsv5853/media-downloader](https://github.com/lsv5853/media-downloader) | 媒体下载器桌面端：yt-dlp/gallery-dl/lux 等多引擎前端 · Qt front end to yt-dlp, gallery-dl, lux and other downloaders | GPL-2.0 |
 | [mpv-android](https://github.com/mpv-android/mpv-android)（★3,798） | [lsv5853/mpv-android](https://github.com/lsv5853/mpv-android) | 安卓 mpv 播放器：libmpv 内核，本地/网络视频播放 · Android video player based on libmpv | MIT |
+| [Captae](https://github.com/sol1560/Captae)（★2,614） | [lsv5853/Captae](https://github.com/lsv5853/Captae) | 本地媒体下载与媒体库：带浏览器扩展与 MCP 服务器 · Local media downloader and library with browser extension and MCP server | AGPL-3.0 |
+| [hometube](https://github.com/EgalitarianMonkey/hometube)（★1,581） | [lsv5853/hometube](https://github.com/lsv5853/hometube) | 家庭视频下载整理：单链接下载并归入家庭媒体服务器结构 · Friendly video downloader organizing content for home media servers | AGPL-3.0 |
+| [Megacubo](https://github.com/EdenwareApps/Megacubo)（★639） | [lsv5853/Megacubo](https://github.com/lsv5853/Megacubo) | IPTV 播放应用：M3U 播放列表与节目单，支持电视盒子 · IPTV streaming app with M3U playlists and EPG, incl. TV boxes | GPL-3.0 |
