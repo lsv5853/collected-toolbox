@@ -47,6 +47,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [gluetun](https://github.com/passteque/gluetun)（★16,225） | [lsv5853/gluetun](https://github.com/lsv5853/gluetun) | 轻量 Docker 里的 VPN 客户端：多家 VPN 提供商、OpenVPN/WireGuard、DNS over TLS · Thin Docker VPN client for multiple providers: OpenVPN/WireGuard, DNS over TLS, built-in proxies | MIT |
 | [v2rayNG](https://github.com/2dust/v2rayNG)（★66,934） | [lsv5853/v2rayNG](https://github.com/lsv5853/v2rayNG) | 安卓端 V2Ray 客户端：支持 Xray 与 v2fly 内核 · V2Ray client for Android, supports Xray and v2fly cores | GPL-3.0 |
 | [subconverter-ng](https://github.com/Jungley8/subconverter-ng)（★66） | [lsv5853/subconverter-ng](https://github.com/lsv5853/subconverter-ng) | 订阅转换工具 Go 重写：全协议矩阵，输出 Clash/Sing-box/小火箭等 · Subscription converter rewritten in Go: full protocol matrix, outputs Clash, Sing-box, Shadowrocket and more | GPL-3.0 |
+| [v2rayA](https://github.com/v2rayA/v2rayA)（★16,001） | [lsv5853/v2rayA](https://github.com/lsv5853/v2rayA) | Xray 网页客户端：Linux/Windows/macOS 全局透明代理 · Web client for Xray core with global transparent proxy | AGPL-3.0 |
 
 ## AI · AI Tools
 
@@ -338,6 +339,12 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [COG-second-brain](https://github.com/huytieu/COG-second-brain)（★1,612） | [lsv5853/COG-second-brain](https://github.com/lsv5853/COG-second-brain) | 自进化第二大脑：35 技能+10 智能体+人脉 CRM · Self-evolving second brain with 35 skills, 10 agents and people CRM | MIT |
 | [shai](https://github.com/ovh/shai)（★641） | [lsv5853/shai](https://github.com/lsv5853/shai) | 终端编程智能体：Rust 实现的结对编程助手 · Terminal coding agent written in Rust | Apache-2.0 |
 | [remote_pi](https://github.com/jacobaraujo7/remote_pi)（★528） | [lsv5853/remote_pi](https://github.com/lsv5853/remote_pi) | 手机远程控制 Pi 编程智能体：扫码配对，离机也能聊 · Control your Pi coding agent from your phone via QR pairing | MIT |
+| [code-review-graph](https://github.com/tirth8205/code-review-graph)（★33,286） | [lsv5853/code-review-graph](https://github.com/lsv5853/code-review-graph) | 本地代码图谱 MCP：让 AI 编程工具只读相关代码，省上下文 · Local-first code intelligence graph for MCP and CLI | MIT |
+| [mlflow](https://github.com/mlflow/mlflow)（★30,056） | [lsv5853/mlflow](https://github.com/lsv5853/mlflow) | AI 工程平台：智能体与大模型调试、评测、监控 · Open source AI engineering platform for agents, LLMs and ML models | Apache-2.0 |
+| [promptfoo](https://github.com/promptfoo/promptfoo)（★28,816） | [lsv5853/promptfoo](https://github.com/lsv5853/promptfoo) | 提示词/智能体/RAG 测试与红队：对比 GPT/Claude/Gemini 表现 · Test prompts, agents and RAGs; red teaming for AI apps | MIT |
+| [opik](https://github.com/comet-ml/opik)（★23,713） | [lsv5853/opik](https://github.com/lsv5853/opik) | 大模型应用调试评测监控：追踪、自动评测、线上监控 · Debug, evaluate and monitor LLM applications and agentic workflows | Apache-2.0 |
+| [deepeval](https://github.com/confident-ai/deepeval)（★20,464） | [lsv5853/deepeval](https://github.com/lsv5853/deepeval) | 大模型评测框架：给智能体与 RAG 写单元测试式评测 · The LLM evaluation framework | Apache-2.0 |
+| [RD-Agent](https://github.com/microsoft/RD-Agent)（★15,912） | [lsv5853/RD-Agent](https://github.com/lsv5853/RD-Agent) | 微软 AI 研发智能体：自动做数据科学研发迭代 · Microsoft AI R&D agent for data science automation | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -618,6 +625,9 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [d2](https://github.com/d2lang/d2)（★26,276） | [lsv5853/d2](https://github.com/lsv5853/d2) | 图表脚本语言：文本转架构图/流程图，写文档配图 · Diagram scripting language that turns text into diagrams | MPL-2.0 |
 | [browsh](https://github.com/browsh-org/browsh)（★19,148） | [lsv5853/browsh](https://github.com/lsv5853/browsh) | 终端文本浏览器：TTY 里渲染现代网页，远程服务器看网页 · Modern text-based browser rendering to TTY | LGPL-2.1 |
 | [booklore](https://github.com/booklore-app/booklore)（★1,440） | [lsv5853/booklore](https://github.com/lsv5853/booklore) | 自托管电子书库：多用户、智能书架、Kobo/KOReader 同步 · Self-hosted multi-user ebook library with Kobo/KOReader sync | AGPL-3.0 |
+| [ansible](https://github.com/ansible/ansible)（★72,009） | [lsv5853/ansible](https://github.com/lsv5853/ansible) | IT 自动化平台：批量部署维护 Mac/NAS/VPS，基石项目 · Radically simple IT automation platform for deployment and maintenance | GPL-3.0 |
+| [fastlane](https://github.com/fastlane/fastlane)（★42,698） | [lsv5853/fastlane](https://github.com/lsv5853/fastlane) | iOS/Android 构建发布自动化：口袋 AI 打包上架流水线 · Automate building and releasing iOS and Android apps | MIT |
+| [maxun](https://github.com/getmaxun/maxun)（★18,680） | [lsv5853/maxun](https://github.com/lsv5853/maxun) | ⚠️需目标站账号凭据（登录态站点）：把网站变成结构化 API，抽取监控网页 · Needs site account credentials for logged-in sites: turn any website into a structured API | AGPL-3.0 |
 
 ## 短视频 · Short Video
 
