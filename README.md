@@ -345,6 +345,11 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [opik](https://github.com/comet-ml/opik)（★23,713） | [lsv5853/opik](https://github.com/lsv5853/opik) | 大模型应用调试评测监控：追踪、自动评测、线上监控 · Debug, evaluate and monitor LLM applications and agentic workflows | Apache-2.0 |
 | [deepeval](https://github.com/confident-ai/deepeval)（★20,464） | [lsv5853/deepeval](https://github.com/lsv5853/deepeval) | 大模型评测框架：给智能体与 RAG 写单元测试式评测 · The LLM evaluation framework | Apache-2.0 |
 | [RD-Agent](https://github.com/microsoft/RD-Agent)（★15,912） | [lsv5853/RD-Agent](https://github.com/lsv5853/RD-Agent) | 微软 AI 研发智能体：自动做数据科学研发迭代 · Microsoft AI R&D agent for data science automation | MIT |
+| [adk-go](https://github.com/google/adk-go)（★9,126） | [lsv5853/adk-go](https://github.com/lsv5853/adk-go) | 谷歌 Go 版智能体开发包：构建评测部署 AI 智能体 · Go toolkit for building, evaluating and deploying AI agents | Apache-2.0 |
+| [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX)（★4,300） | [lsv5853/Rapid-MLX](https://github.com/lsv5853/Rapid-MLX) | Apple Silicon MLX 推理服务器：OpenAI/Anthropic 兼容接口，Mac 本地模型加速 · OpenAI/Anthropic-compatible LLM inference server for Apple Silicon on MLX | Apache-2.0 |
+| [vllm-mlx](https://github.com/waybarrios/vllm-mlx)（★1,688） | [lsv5853/vllm-mlx](https://github.com/lsv5853/vllm-mlx) | Apple Silicon 高性能推理服务器：原生 MLX、连续批处理、多模态 · High-performance LLM inference server for Apple Silicon, native MLX | Apache-2.0 |
+| [ollama-gui](https://github.com/HelgeSverre/ollama-gui)（★1,283） | [lsv5853/ollama-gui](https://github.com/lsv5853/ollama-gui) | Ollama 网页聊天界面：浏览器里聊 Mac 本地模型 · Web interface for chatting with local LLMs via the Ollama API | MIT |
+| [aiperf](https://github.com/ai-dynamo/aiperf)（★997） | [lsv5853/aiperf](https://github.com/lsv5853/aiperf) | 生成式 AI 性能基准工具：测推理服务吞吐与延迟 · Benchmarking tool for generative AI model serving performance | Apache-2.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -628,6 +633,11 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [ansible](https://github.com/ansible/ansible)（★72,009） | [lsv5853/ansible](https://github.com/lsv5853/ansible) | IT 自动化平台：批量部署维护 Mac/NAS/VPS，基石项目 · Radically simple IT automation platform for deployment and maintenance | GPL-3.0 |
 | [fastlane](https://github.com/fastlane/fastlane)（★42,698） | [lsv5853/fastlane](https://github.com/lsv5853/fastlane) | iOS/Android 构建发布自动化：口袋 AI 打包上架流水线 · Automate building and releasing iOS and Android apps | MIT |
 | [maxun](https://github.com/getmaxun/maxun)（★18,680） | [lsv5853/maxun](https://github.com/lsv5853/maxun) | ⚠️需目标站账号凭据（登录态站点）：把网站变成结构化 API，抽取监控网页 · Needs site account credentials for logged-in sites: turn any website into a structured API | AGPL-3.0 |
+| [reviewdog](https://github.com/reviewdog/reviewdog)（★9,834） | [lsv5853/reviewdog](https://github.com/lsv5853/reviewdog) | 自动代码审查工具：接任意静态分析，评论到 PR · Automated code review tool integrated with any code analysis tools | MIT |
+| [openstatus](https://github.com/openstatusHQ/openstatus)（★9,332） | [lsv5853/openstatus](https://github.com/lsv5853/openstatus) | 开源状态页与可用性监控：自建服务健康看板 · Open-source status page, incident response and uptime monitoring | AGPL-3.0 |
+| [hertzbeat](https://github.com/apache/hertzbeat)（★7,590） | [lsv5853/hertzbeat](https://github.com/lsv5853/hertzbeat) | AI 实时可观测系统：监控服务器/数据库/网站并告警 · AI-powered real-time observability system | Apache-2.0 |
+| [tianji](https://github.com/msgbyte/tianji)（★3,137） | [lsv5853/tianji](https://github.com/lsv5853/tianji) | 网站分析+可用性监控+服务器状态三合一，自托管 · Website analytics, uptime monitor and server status in one | Apache-2.0 |
+| [self-host](https://github.com/ajnart/self-host)（★1,624） | [lsv5853/self-host](https://github.com/lsv5853/self-host) | 单文件自托管应用安装器：不懂 Docker 也能在家跑自托管应用 · One binary installs and runs self-hosted apps at home, no Docker knowledge needed | Apache-2.0 |
 
 ## 短视频 · Short Video
 
