@@ -350,6 +350,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [vllm-mlx](https://github.com/waybarrios/vllm-mlx)（★1,688） | [lsv5853/vllm-mlx](https://github.com/lsv5853/vllm-mlx) | Apple Silicon 高性能推理服务器：原生 MLX、连续批处理、多模态 · High-performance LLM inference server for Apple Silicon, native MLX | Apache-2.0 |
 | [ollama-gui](https://github.com/HelgeSverre/ollama-gui)（★1,283） | [lsv5853/ollama-gui](https://github.com/lsv5853/ollama-gui) | Ollama 网页聊天界面：浏览器里聊 Mac 本地模型 · Web interface for chatting with local LLMs via the Ollama API | MIT |
 | [aiperf](https://github.com/ai-dynamo/aiperf)（★997） | [lsv5853/aiperf](https://github.com/lsv5853/aiperf) | 生成式 AI 性能基准工具：测推理服务吞吐与延迟 · Benchmarking tool for generative AI model serving performance | Apache-2.0 |
+| [Olive](https://github.com/microsoft/Olive)（★45） | [lsv5853/Olive](https://github.com/lsv5853/Olive) | 微软 ONNX 模型优化工具包：量化、微调与 CPU/GPU/NPU 硬件适配，带 Skills/MCP 组件 · Microsoft ONNX model optimization toolkit: quantization, finetuning and CPU/GPU/NPU hardware targeting, with Skills/MCP components | MIT |
 
 ## 科技工具 · Tech & Utilities
 
