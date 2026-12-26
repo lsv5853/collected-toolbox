@@ -351,6 +351,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [ollama-gui](https://github.com/HelgeSverre/ollama-gui)（★1,283） | [lsv5853/ollama-gui](https://github.com/lsv5853/ollama-gui) | Ollama 网页聊天界面：浏览器里聊 Mac 本地模型 · Web interface for chatting with local LLMs via the Ollama API | MIT |
 | [aiperf](https://github.com/ai-dynamo/aiperf)（★997） | [lsv5853/aiperf](https://github.com/lsv5853/aiperf) | 生成式 AI 性能基准工具：测推理服务吞吐与延迟 · Benchmarking tool for generative AI model serving performance | Apache-2.0 |
 | [Olive](https://github.com/microsoft/Olive)（★45） | [lsv5853/Olive](https://github.com/lsv5853/Olive) | 微软 ONNX 模型优化工具包：量化、微调与 CPU/GPU/NPU 硬件适配，带 Skills/MCP 组件 · Microsoft ONNX model optimization toolkit: quantization, finetuning and CPU/GPU/NPU hardware targeting, with Skills/MCP components | MIT |
+| [RivalSearchMCP](https://github.com/damionrashford/RivalSearchMCP)（★144） | [lsv5853/RivalSearchMCP](https://github.com/lsv5853/RivalSearchMCP) | 确定性调研 MCP：5 引擎搜索+9 平台社媒+学术库聚合 · Deterministic research MCP: multi-engine web, social and academic search | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -639,6 +640,15 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [hertzbeat](https://github.com/apache/hertzbeat)（★7,590） | [lsv5853/hertzbeat](https://github.com/lsv5853/hertzbeat) | AI 实时可观测系统：监控服务器/数据库/网站并告警 · AI-powered real-time observability system | Apache-2.0 |
 | [tianji](https://github.com/msgbyte/tianji)（★3,137） | [lsv5853/tianji](https://github.com/lsv5853/tianji) | 网站分析+可用性监控+服务器状态三合一，自托管 · Website analytics, uptime monitor and server status in one | Apache-2.0 |
 | [self-host](https://github.com/ajnart/self-host)（★1,624） | [lsv5853/self-host](https://github.com/lsv5853/self-host) | 单文件自托管应用安装器：不懂 Docker 也能在家跑自托管应用 · One binary installs and runs self-hosted apps at home, no Docker knowledge needed | Apache-2.0 |
+| [metis](https://github.com/arm/metis)（★920） | [lsv5853/metis](https://github.com/lsv5853/metis) | AI 深度安全代码审查工具（Arm 出品） · AI-driven tool for deep security code review by Arm | Apache-2.0 |
+| [ai-review](https://github.com/Nikita-Filonov/ai-review)（★624） | [lsv5853/ai-review](https://github.com/lsv5853/ai-review) | AI 代码审查：支持 GitHub/GitLab/Bitbucket 等多平台 · AI-powered code review for GitHub, GitLab, Bitbucket and more | Apache-2.0 |
+| [homelab-monitor](https://github.com/SikamikanikoBG/homelab-monitor)（★256） | [lsv5853/homelab-monitor](https://github.com/lsv5853/homelab-monitor) | 家庭实验室监控面板：GPU/本地 AI 显存/Docker/电费，带只读 MCP · Self-hosted homelab dashboard: GPU, local-AI VRAM, Docker, energy costs, read-only MCP | MIT |
+| [ionic-framework](https://github.com/ionic-team/ionic-framework)（★52,885） | [lsv5853/ionic-framework](https://github.com/lsv5853/ionic-framework) | 跨平台 UI 工具包：一套代码做 iOS/Android/PWA，口袋 AI 跨端备选 · Cross-platform UI toolkit for iOS, Android and PWA apps | MIT |
+| [daisyui](https://github.com/saadeghi/daisyui)（★43,279） | [lsv5853/daisyui](https://github.com/lsv5853/daisyui) | Tailwind CSS 组件库：快速拼好看的网页界面 · The most popular Tailwind CSS component library | MIT |
+| [layui](https://github.com/layui/layui)（★30,606） | [lsv5853/layui](https://github.com/lsv5853/layui) | 国产 Web UI 组件库：遵循浏览器原生态，嘉禾后台页面可用 · Web UI component library following native browser patterns | MIT |
+| [react-spectrum](https://github.com/adobe/react-spectrum)（★16,178） | [lsv5853/react-spectrum](https://github.com/lsv5853/react-spectrum) | Adobe 的 React 组件与无障碍工具库 · Adobe libraries for adaptive, accessible React user experiences | Apache-2.0 |
+| [tamagui](https://github.com/tamagui/tamagui)（★14,350） | [lsv5853/tamagui](https://github.com/lsv5853/tamagui) | React/React Native 通用 UI 与样式编译器：一套界面双端跑 · Style React and React Native fast with an optional UI kit | MIT |
+| [shadcn-vue](https://github.com/unovue/shadcn-vue)（★10,939） | [lsv5853/shadcn-vue](https://github.com/lsv5853/shadcn-vue) | shadcn-ui 的 Vue 版组件库 · Vue port of shadcn-ui | MIT |
 
 ## 短视频 · Short Video
 
