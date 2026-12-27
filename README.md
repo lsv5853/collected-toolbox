@@ -352,6 +352,11 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [aiperf](https://github.com/ai-dynamo/aiperf)（★997） | [lsv5853/aiperf](https://github.com/lsv5853/aiperf) | 生成式 AI 性能基准工具：测推理服务吞吐与延迟 · Benchmarking tool for generative AI model serving performance | Apache-2.0 |
 | [Olive](https://github.com/microsoft/Olive)（★45） | [lsv5853/Olive](https://github.com/lsv5853/Olive) | 微软 ONNX 模型优化工具包：量化、微调与 CPU/GPU/NPU 硬件适配，带 Skills/MCP 组件 · Microsoft ONNX model optimization toolkit: quantization, finetuning and CPU/GPU/NPU hardware targeting, with Skills/MCP components | MIT |
 | [RivalSearchMCP](https://github.com/damionrashford/RivalSearchMCP)（★144） | [lsv5853/RivalSearchMCP](https://github.com/lsv5853/RivalSearchMCP) | 确定性调研 MCP：5 引擎搜索+9 平台社媒+学术库聚合 · Deterministic research MCP: multi-engine web, social and academic search | MIT |
+| [open-codesign](https://github.com/OpenCoworkAI/open-codesign)（★8,383） | [lsv5853/open-codesign](https://github.com/lsv5853/open-codesign) | ⚠️需自备 Claude Code/Codex API Key：开源 AI 设计工具，一句话出原型 · Needs your own Claude Code/Codex API key: open-source AI design tool, prompt to prototype | MIT |
+| [gradio](https://github.com/gradio-app/gradio)（★44,431） | [lsv5853/gradio](https://github.com/lsv5853/gradio) | Python 快速搭 AI 应用界面：本地模型演示与工具页 · Build and share machine learning apps in Python | Apache-2.0 |
+| [design-extract](https://github.com/Manavarya09/design-extract)（★5,430） | [lsv5853/design-extract](https://github.com/lsv5853/design-extract) | 一条命令提取任意网站的设计系统（色板/字体/间距）成设计令牌 · Extract any website design system into tokens with one command | MIT |
+| [stagehand](https://github.com/browserbase/stagehand)（★26,428） | [lsv5853/stagehand](https://github.com/lsv5853/stagehand) | ⚠️云端模式需 Browserbase 账号凭据（可本地跑）：AI 驱动浏览器抽数据、操作网页 · Cloud mode needs Browserbase credentials (local run possible): AI SDK to extract data and act on websites | MIT |
+| [social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills)（★143） | [lsv5853/social-media-agent-skills](https://github.com/lsv5853/social-media-agent-skills) | 社媒调研智能体技能：爆款帖、评论挖掘、广告库拆解 · Social media research skills for AI agents | MIT |
 
 ## 科技工具 · Tech & Utilities
 
@@ -649,6 +654,11 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [react-spectrum](https://github.com/adobe/react-spectrum)（★16,178） | [lsv5853/react-spectrum](https://github.com/lsv5853/react-spectrum) | Adobe 的 React 组件与无障碍工具库 · Adobe libraries for adaptive, accessible React user experiences | Apache-2.0 |
 | [tamagui](https://github.com/tamagui/tamagui)（★14,350） | [lsv5853/tamagui](https://github.com/lsv5853/tamagui) | React/React Native 通用 UI 与样式编译器：一套界面双端跑 · Style React and React Native fast with an optional UI kit | MIT |
 | [shadcn-vue](https://github.com/unovue/shadcn-vue)（★10,939） | [lsv5853/shadcn-vue](https://github.com/lsv5853/shadcn-vue) | shadcn-ui 的 Vue 版组件库 · Vue port of shadcn-ui | MIT |
+| [vue-fabric-editor](https://github.com/ikuaitu/vue-fabric-editor)（★8,020） | [lsv5853/vue-fabric-editor](https://github.com/lsv5853/vue-fabric-editor) | 快图设计：基于 fabric.js 的开源图片/海报编辑器，可自定义模板 · fabric.js and Vue based open-source image and poster editor | MIT |
+| [pricebuddy](https://github.com/jez500/pricebuddy)（★1,862） | [lsv5853/pricebuddy](https://github.com/lsv5853/pricebuddy) | 自托管价格追踪：盯商品价格，降到目标价发通知 · Self-hostable price tracker with notifications | GPL-3.0 |
+| [appstore-discounts](https://github.com/appstore-discounts/appstore-discounts)（★414） | [lsv5853/appstore-discounts](https://github.com/lsv5853/appstore-discounts) | App Store 折扣追踪：GitHub Actions 跑，支持 RSS/Telegram/钉钉通知 · App Store discounts tracker on GitHub Actions with RSS/Telegram/DingTalk alerts | MIT |
+| [google-news-scraper](https://github.com/lewisdonovan/google-news-scraper)（★391） | [lsv5853/google-news-scraper](https://github.com/lsv5853/google-news-scraper) | 抓 Google News 搜索与头条成 JSON，无头浏览器都不用 · Scrape Google News results and top stories as JSON, no headless browser | MIT |
+| [spree](https://github.com/spree/spree)（★15,910） | [lsv5853/spree](https://github.com/lsv5853/spree) | 开源电商平台：DTC/B2B/多商户，独立站备选 · Open source commerce platform for DTC, B2B and marketplaces | BSD-3-Clause |
 
 ## 短视频 · Short Video
 
