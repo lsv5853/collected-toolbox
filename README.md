@@ -357,6 +357,10 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [design-extract](https://github.com/Manavarya09/design-extract)（★5,430） | [lsv5853/design-extract](https://github.com/lsv5853/design-extract) | 一条命令提取任意网站的设计系统（色板/字体/间距）成设计令牌 · Extract any website design system into tokens with one command | MIT |
 | [stagehand](https://github.com/browserbase/stagehand)（★26,428） | [lsv5853/stagehand](https://github.com/lsv5853/stagehand) | ⚠️云端模式需 Browserbase 账号凭据（可本地跑）：AI 驱动浏览器抽数据、操作网页 · Cloud mode needs Browserbase credentials (local run possible): AI SDK to extract data and act on websites | MIT |
 | [social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills)（★143） | [lsv5853/social-media-agent-skills](https://github.com/lsv5853/social-media-agent-skills) | 社媒调研智能体技能：爆款帖、评论挖掘、广告库拆解 · Social media research skills for AI agents | MIT |
+| [claude-seo](https://github.com/AgriciDaniel/claude-seo)（★37,152） | [lsv5853/claude-seo](https://github.com/lsv5853/claude-seo) | Claude Code 的 SEO 技能包：技术 SEO、E-E-A-T、结构化数据一条龙 · Universal SEO skill for Claude Code | MIT |
+| [notfair-plugin](https://github.com/nowork-studio/notfair-plugin)（★4,459） | [lsv5853/notfair-plugin](https://github.com/lsv5853/notfair-plugin) | 给 AI 智能体的 SEO/GEO/营销技能包 · Open-source SEO, GEO and marketing skills for AI agents | MIT |
+| [gstack](https://github.com/garrytan/gstack)（★146,195） | [lsv5853/gstack](https://github.com/lsv5853/gstack) | 智能体代码交付守卫：审查、QA、危险命令拦截，PR 自带证据 · Ship agent-written code you can trust: review, QA and a destructive-command guard | MIT |
+| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)（★95,096） | [lsv5853/PaddleOCR](https://github.com/lsv5853/PaddleOCR) | 百度 OCR 工具包：PDF/图片转结构化数据，喂给 AI 知识库 · Turn PDFs and images into structured data for AI: lightweight OCR toolkit | Apache-2.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -659,6 +663,12 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [appstore-discounts](https://github.com/appstore-discounts/appstore-discounts)（★414） | [lsv5853/appstore-discounts](https://github.com/lsv5853/appstore-discounts) | App Store 折扣追踪：GitHub Actions 跑，支持 RSS/Telegram/钉钉通知 · App Store discounts tracker on GitHub Actions with RSS/Telegram/DingTalk alerts | MIT |
 | [google-news-scraper](https://github.com/lewisdonovan/google-news-scraper)（★391） | [lsv5853/google-news-scraper](https://github.com/lsv5853/google-news-scraper) | 抓 Google News 搜索与头条成 JSON，无头浏览器都不用 · Scrape Google News results and top stories as JSON, no headless browser | MIT |
 | [spree](https://github.com/spree/spree)（★15,910） | [lsv5853/spree](https://github.com/lsv5853/spree) | 开源电商平台：DTC/B2B/多商户，独立站备选 · Open source commerce platform for DTC, B2B and marketplaces | BSD-3-Clause |
+| [evershop](https://github.com/evershopcommerce/evershop)（★10,609） | [lsv5853/evershop](https://github.com/lsv5853/evershop) | TypeScript 电商平台：轻量独立站 · TypeScript e-commerce platform | GPL-3.0 |
+| [polar](https://github.com/polarsource/polar)（★10,591） | [lsv5853/polar](https://github.com/lsv5853/polar) | ⚠️托管版需 Polar 账号（可自托管）：数字产品计费与订阅平台 · Hosted version needs a Polar account (self-hostable): billing platform for digital products | Apache-2.0 |
+| [open-payment-host](https://github.com/abishekmuthian/open-payment-host)（★247） | [lsv5853/open-payment-host](https://github.com/lsv5853/open-payment-host) | 自托管数字产品售卖：Gumroad 平替，不被抽双份佣金 · Self-hosted Gumroad alternative for selling digital products | AGPL-3.0 |
+| [gorush](https://github.com/appleboy/gorush)（★8,810） | [lsv5853/gorush](https://github.com/lsv5853/gorush) | Go 写的推送通知服务器：自建消息推送通道，可自部署 · Push notification server written in Go, self-hostable | MIT |
+| [rocketmq](https://github.com/apache/rocketmq)（★22,681） | [lsv5853/rocketmq](https://github.com/lsv5853/rocketmq) | Apache 消息队列：云原生消息与流处理平台，可自部署 · Cloud native messaging and streaming platform, self-hostable | Apache-2.0 |
+| [nats-server](https://github.com/nats-io/nats-server)（★21,462） | [lsv5853/nats-server](https://github.com/lsv5853/nats-server) | NATS 消息系统服务器：轻量高性能消息网关底座，可自部署 · High-performance NATS messaging server, self-hostable | Apache-2.0 |
 
 ## 短视频 · Short Video
 
