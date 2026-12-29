@@ -361,6 +361,10 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [notfair-plugin](https://github.com/nowork-studio/notfair-plugin)（★4,459） | [lsv5853/notfair-plugin](https://github.com/lsv5853/notfair-plugin) | 给 AI 智能体的 SEO/GEO/营销技能包 · Open-source SEO, GEO and marketing skills for AI agents | MIT |
 | [gstack](https://github.com/garrytan/gstack)（★146,195） | [lsv5853/gstack](https://github.com/lsv5853/gstack) | 智能体代码交付守卫：审查、QA、危险命令拦截，PR 自带证据 · Ship agent-written code you can trust: review, QA and a destructive-command guard | MIT |
 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)（★95,096） | [lsv5853/PaddleOCR](https://github.com/lsv5853/PaddleOCR) | 百度 OCR 工具包：PDF/图片转结构化数据，喂给 AI 知识库 · Turn PDFs and images into structured data for AI: lightweight OCR toolkit | Apache-2.0 |
+| [cognee](https://github.com/topoteretes/cognee)（★34,293） | [lsv5853/cognee](https://github.com/lsv5853/cognee) | 智能体长期记忆 SDK：给 Agent 持久记忆 · Open-source agent memory SDK: persistent long-term memory for AI agents | Apache-2.0 |
+| [rasa](https://github.com/RasaHQ/rasa)（★21,425） | [lsv5853/rasa](https://github.com/lsv5853/rasa) | 对话 AI 框架：文字与语音对话自动化、NLU 与对话管理 · Open source framework to automate text and voice conversations | Apache-2.0 |
+| [leon](https://github.com/leon-ai/leon)（★17,804） | [lsv5853/leon](https://github.com/lsv5853/leon) | 开源个人 AI 助理：自托管语音/文字助手 · Open-source personal AI assistant | MIT |
+| [BrowserOS](https://github.com/browseros-ai/BrowserOS)（★14,870） | [lsv5853/BrowserOS](https://github.com/lsv5853/BrowserOS) | 为智能体造的浏览器：Agent 原生浏览与操作网页 · The browser built for AI agents | AGPL-3.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -693,6 +697,8 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills)（★808） | [lsv5853/claude-shorts-skills](https://github.com/lsv5853/claude-shorts-skills) | Claude Code 技能包：把电脑变成动画工作室，做 3D 卡通故事短视频 · Claude Code skill pack: turn your PC into an animation studio for 3D cartoon story Shorts | MIT |
 | [ai-shortVideo-pipeline](https://github.com/myccarl/ai-shortVideo-pipeline)（★849） | [lsv5853/ai-shortVideo-pipeline](https://github.com/lsv5853/ai-shortVideo-pipeline) | AI 短视频生产流水线：多模型故障转移与全栈编排 · End-to-end AI short-video production pipeline with multi-model failover | MIT |
 | [clipify](https://github.com/louisedesadeleer/clipify)（★746） | [lsv5853/clipify](https://github.com/lsv5853/clipify) | Claude Code 技能：长视频自动切竖屏短片并烧字幕 · Claude Code skill turning long videos into vertical social clips with captions | MIT |
+| [YuE](https://github.com/multimodal-art-projection/YuE)（★14,218） | [lsv5853/YuE](https://github.com/lsv5853/YuE) | AI 音乐生成：零样本翻唱与智能体式音乐编辑 · AI music generation with zero-shot covers and agentic music editing | Apache-2.0 |
+| [voice-pro](https://github.com/abus-aikorea/voice-pro)（★13,582） | [lsv5853/voice-pro](https://github.com/lsv5853/voice-pro) | 创作者语音工作台：TTS＋零样本声音克隆 Gradio 界面 · Gradio WebUI for TTS and zero-shot voice cloning | GPL-3.0 |
 
 ## 多媒体 · Multimedia
 
@@ -824,3 +830,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [Captae](https://github.com/sol1560/Captae)（★2,614） | [lsv5853/Captae](https://github.com/lsv5853/Captae) | 本地媒体下载与媒体库：带浏览器扩展与 MCP 服务器 · Local media downloader and library with browser extension and MCP server | AGPL-3.0 |
 | [hometube](https://github.com/EgalitarianMonkey/hometube)（★1,581） | [lsv5853/hometube](https://github.com/lsv5853/hometube) | 家庭视频下载整理：单链接下载并归入家庭媒体服务器结构 · Friendly video downloader organizing content for home media servers | AGPL-3.0 |
 | [Megacubo](https://github.com/EdenwareApps/Megacubo)（★639） | [lsv5853/Megacubo](https://github.com/lsv5853/Megacubo) | IPTV 播放应用：M3U 播放列表与节目单，支持电视盒子 · IPTV streaming app with M3U playlists and EPG, incl. TV boxes | GPL-3.0 |
+| [xbmc](https://github.com/xbmc/xbmc)（★21,703） | [lsv5853/xbmc](https://github.com/lsv5853/xbmc) | Kodi 家庭影院媒体中心：极空间/NAS 播放端备选 · Kodi home theater and media center software | GPL-2.0 |
+| [video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover)（★14,281） | [lsv5853/video-subtitle-remover](https://github.com/lsv5853/video-subtitle-remover) | AI 去硬字幕/水印：本地实现，不用第三方 API · AI-based hard subtitle and watermark removal, runs locally | Apache-2.0 |
+| [video-subtitle-extractor](https://github.com/YaoFANGUK/video-subtitle-extractor)（★9,847） | [lsv5853/video-subtitle-extractor](https://github.com/lsv5853/video-subtitle-extractor) | 视频硬字幕提取生成 SRT：本地深度学习识别 · Extract hard-coded video subtitles to SRT locally | Apache-2.0 |
+| [xdm](https://github.com/subhra74/xdm)（★9,496） | [lsv5853/xdm](https://github.com/lsv5853/xdm) | Xtreme Download Manager：下载加速＋视频下载 · Fast download accelerator and video downloader | GPL-3.0 |
