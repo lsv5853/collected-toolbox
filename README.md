@@ -282,7 +282,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [ChatDev](https://github.com/OpenBMB/ChatDev)（★34,934） | [lsv5853/ChatDev](https://github.com/lsv5853/ChatDev) | ⚠️需 OpenAI 兼容 API Key：多智能体协作写软件，ChatDev 2.0 · ChatDev 2.0: build software through LLM-powered multi-agent collaboration (needs an OpenAI-compatible API key) | Apache-2.0 |
 | [sim](https://github.com/simstudioai/sim)（★30,273） | [lsv5853/sim](https://github.com/lsv5853/sim) | ⚠️需自备 LLM API Key：可视化搭建、部署与监控 AI 智能体与工作流的协作平台 · Collaborative workspace to build, deploy and monitor AI agents and workflows (bring your own LLM API key) | Apache-2.0 |
 | [ego-lite](https://github.com/citrolabs/ego-lite)（★26,816） | [lsv5853/ego-lite](https://github.com/lsv5853/ego-lite) | ⚠️需登录态：AI 智能体的极速浏览器，共享已登录的浏览器会话做自动化 · The fastest browser for AI agents: run web automation using your logged-in browser state, zero config | MIT |
-| [skyvern](https://github.com/Skyvern-AI/skyvern)（★23,643） | [lsv5853/skyvern](https://github.com/lsv5853/skyvern) | AI 浏览器自动化：用 AI 自动完成网页操作流程 · Automate browser-based workflows with AI (needs an LLM API key) | AGPL-3.0 |
+| [skyvern](https://github.com/Skyvern-AI/skyvern)（★23,643） | [lsv5853/skyvern](https://github.com/lsv5853/skyvern) | ⚠️需 LLM API Key：AI 浏览器自动化，用 AI 自动完成网页操作流程 · Automate browser-based workflows with AI (needs an LLM API key) | AGPL-3.0 |
 | [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners)（★17,822） | [lsv5853/mcp-for-beginners](https://github.com/lsv5853/mcp-for-beginners) | 微软官方 MCP 入门课：从零学模型上下文协议 · Microsoft's official MCP curriculum: fundamentals of the Model Context Protocol with real-world examples in six languages | MIT |
 | [trigger.dev](https://github.com/triggerdotdev/trigger.dev)（★16,919） | [lsv5853/trigger.dev](https://github.com/lsv5853/trigger.dev) | 可靠的 AI 智能体与工作流平台：后台任务、定时与编排 · Build and deploy durable AI agents and workflows: scheduled and long-running background jobs with retries | Apache-2.0 |
 | [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli)（★6,691） | [lsv5853/gemini-notebook-mcp-cli](https://github.com/lsv5853/gemini-notebook-mcp-cli) | ⚠️需 Google 账号：Gemini Notebook 的命令行＋MCP 接入 · Programmatic access to Gemini Notebook via CLI and MCP server (needs Google login) | MIT |
@@ -365,6 +365,13 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [rasa](https://github.com/RasaHQ/rasa)（★21,425） | [lsv5853/rasa](https://github.com/lsv5853/rasa) | 对话 AI 框架：文字与语音对话自动化、NLU 与对话管理 · Open source framework to automate text and voice conversations | Apache-2.0 |
 | [leon](https://github.com/leon-ai/leon)（★17,804） | [lsv5853/leon](https://github.com/lsv5853/leon) | 开源个人 AI 助理：自托管语音/文字助手 · Open-source personal AI assistant | MIT |
 | [BrowserOS](https://github.com/browseros-ai/BrowserOS)（★14,870） | [lsv5853/BrowserOS](https://github.com/lsv5853/BrowserOS) | 为智能体造的浏览器：Agent 原生浏览与操作网页 · The browser built for AI agents | AGPL-3.0 |
+| [nocturne_memory](https://github.com/Dataojitori/nocturne_memory)（★1,461） | [lsv5853/nocturne_memory](https://github.com/lsv5853/nocturne_memory) | MCP 智能体长期记忆服务器：可回滚、可视化 · Lightweight rollbackable visual long-term memory server for MCP agents | MIT |
+| [LightMem](https://github.com/zjunlp/LightMem)（★1,243） | [lsv5853/LightMem](https://github.com/lsv5853/LightMem) | 轻量记忆增强生成：ICLR 2026 智能体记忆研究实现 · Lightweight and efficient memory-augmented generation (ICLR 2026) | MIT |
+| [memoria](https://github.com/matrixorigin/memoria)（★639） | [lsv5853/memoria](https://github.com/lsv5853/memoria) | 智能体安全记忆管理：保数据完整、减幻觉 · Secure memory management for AI agents | Apache-2.0 |
+| [personal-agent-template](https://github.com/vercel-labs/personal-agent-template)（★519） | [lsv5853/personal-agent-template](https://github.com/lsv5853/personal-agent-template) | ⚠️接 Slack/Linear 需相应账号凭据：持久个人 AI 智能体模板，含长期记忆 · Slack/Linear integration needs those account credentials: durable personal AI agent template with long-term memory | MIT |
+| [LightningRAG](https://github.com/LightningRAG/LightningRAG)（★457） | [lsv5853/LightningRAG](https://github.com/lsv5853/LightningRAG) | 全栈 RAG 脚手架：Vue＋Gin，前后端分离可扩展 · Full-stack Vue and Gin RAG starter | Apache-2.0 |
+| [flowcraft](https://github.com/GizClaw/flowcraft)（★374） | [lsv5853/flowcraft](https://github.com/lsv5853/flowcraft) | Go 智能体 SDK：长期记忆、知识检索与语音 · Go SDK for AI agents with long-term memory, knowledge retrieval and voice | MIT |
+| [uteke](https://github.com/codecoradev/uteke)（★351） | [lsv5853/uteke](https://github.com/lsv5853/uteke) | 智能体长期记忆（MCP）：单 Rust 二进制、离线可用 · Long-term memory for AI agents via MCP, one offline Rust binary | Apache-2.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -699,6 +706,7 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [clipify](https://github.com/louisedesadeleer/clipify)（★746） | [lsv5853/clipify](https://github.com/lsv5853/clipify) | Claude Code 技能：长视频自动切竖屏短片并烧字幕 · Claude Code skill turning long videos into vertical social clips with captions | MIT |
 | [YuE](https://github.com/multimodal-art-projection/YuE)（★14,218） | [lsv5853/YuE](https://github.com/lsv5853/YuE) | AI 音乐生成：零样本翻唱与智能体式音乐编辑 · AI music generation with zero-shot covers and agentic music editing | Apache-2.0 |
 | [voice-pro](https://github.com/abus-aikorea/voice-pro)（★13,582） | [lsv5853/voice-pro](https://github.com/lsv5853/voice-pro) | 创作者语音工作台：TTS＋零样本声音克隆 Gradio 界面 · Gradio WebUI for TTS and zero-shot voice cloning | GPL-3.0 |
+| [tscaps](https://github.com/francozanardi/tscaps)（★174） | [lsv5853/tscaps](https://github.com/lsv5853/tscaps) | 浏览器短视频编辑器：主打动画字幕与短视频 · Open-source browser video editor focused on animated captions and short-form content | AGPL-3.0 |
 
 ## 多媒体 · Multimedia
 
@@ -834,3 +842,5 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover)（★14,281） | [lsv5853/video-subtitle-remover](https://github.com/lsv5853/video-subtitle-remover) | AI 去硬字幕/水印：本地实现，不用第三方 API · AI-based hard subtitle and watermark removal, runs locally | Apache-2.0 |
 | [video-subtitle-extractor](https://github.com/YaoFANGUK/video-subtitle-extractor)（★9,847） | [lsv5853/video-subtitle-extractor](https://github.com/lsv5853/video-subtitle-extractor) | 视频硬字幕提取生成 SRT：本地深度学习识别 · Extract hard-coded video subtitles to SRT locally | Apache-2.0 |
 | [xdm](https://github.com/subhra74/xdm)（★9,496） | [lsv5853/xdm](https://github.com/lsv5853/xdm) | Xtreme Download Manager：下载加速＋视频下载 · Fast download accelerator and video downloader | GPL-3.0 |
+| [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api)（★8,788） | [lsv5853/youtube-transcript-api](https://github.com/lsv5853/youtube-transcript-api) | 取 YouTube 字幕/逐字稿的 Python API · Python API to get YouTube transcripts and subtitles | MIT |
+| [prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)（★8,257） | [lsv5853/prism-download-manager](https://github.com/lsv5853/prism-download-manager) | 跨平台下载管理器：IDM 平替，32 连接＋浏览器集成 · Free open-source IDM alternative for Windows, macOS and Linux | MIT |
