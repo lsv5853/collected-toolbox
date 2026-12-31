@@ -372,6 +372,18 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [LightningRAG](https://github.com/LightningRAG/LightningRAG)（★457） | [lsv5853/LightningRAG](https://github.com/lsv5853/LightningRAG) | 全栈 RAG 脚手架：Vue＋Gin，前后端分离可扩展 · Full-stack Vue and Gin RAG starter | Apache-2.0 |
 | [flowcraft](https://github.com/GizClaw/flowcraft)（★374） | [lsv5853/flowcraft](https://github.com/lsv5853/flowcraft) | Go 智能体 SDK：长期记忆、知识检索与语音 · Go SDK for AI agents with long-term memory, knowledge retrieval and voice | MIT |
 | [uteke](https://github.com/codecoradev/uteke)（★351） | [lsv5853/uteke](https://github.com/lsv5853/uteke) | 智能体长期记忆（MCP）：单 Rust 二进制、离线可用 · Long-term memory for AI agents via MCP, one offline Rust binary | Apache-2.0 |
+| [omlx](https://github.com/jundot/omlx)（★26,650） | [lsv5853/omlx](https://github.com/lsv5853/omlx) | Apple Silicon 本地 LLM 推理服务器：连续批处理＋SSD 缓存，菜单栏管理 · LLM inference server with continuous batching and SSD caching for Apple Silicon | Apache-2.0 |
+| [airllm](https://github.com/lyogavin/airllm)（★44,743） | [lsv5853/airllm](https://github.com/lsv5853/airllm) | AirLLM：单张 4GB 显卡跑超大模型推理 · Run huge LLMs on a single 4GB GPU | Apache-2.0 |
+| [ktransformers](https://github.com/kvcache-ai/ktransformers)（★19,835） | [lsv5853/ktransformers](https://github.com/lsv5853/ktransformers) | 异构 LLM 推理/微调优化框架（KTransformers） · Flexible framework for heterogeneous LLM inference and fine-tuning | Apache-2.0 |
+| [OpenLLM](https://github.com/bentoml/OpenLLM)（★12,644） | [lsv5853/OpenLLM](https://github.com/lsv5853/OpenLLM) | 把开源大模型跑成 OpenAI 兼容 API 端点 · Run open-source LLMs as OpenAI-compatible API endpoints | Apache-2.0 |
+| [lmdeploy](https://github.com/InternLM/lmdeploy)（★8,191） | [lsv5853/lmdeploy](https://github.com/lsv5853/lmdeploy) | LMDeploy：大模型压缩、部署与推理服务工具包 · Toolkit for compressing, deploying and serving LLMs | Apache-2.0 |
+| [ODS](https://github.com/Osmantic/ODS)（★8,358） | [lsv5853/ODS](https://github.com/lsv5853/ODS) | 自有硬件本地 AI 一体包：模型、聊天、智能体与工作流 · Local AI on your own hardware: models, chat, agents and workflows | Apache-2.0 |
+| [vllm-metal](https://github.com/vllm-project/vllm-metal)（★2,137） | [lsv5853/vllm-metal](https://github.com/lsv5853/vllm-metal) | vLLM 的 Apple Silicon 硬件插件（Metal） · vLLM hardware plugin for Apple Silicon | Apache-2.0 |
+| [nativ](https://github.com/Neywa-Labs/nativ)（★1,659） | [lsv5853/nativ](https://github.com/lsv5853/nativ) | Mac 本地 AI 应用：Apple Silicon 跑开源模型，数据不出本机 · Local AI app for Mac on Apple Silicon, nothing leaves your Mac | MIT |
+| [respan-gateway](https://github.com/respanai/respan-gateway)（★1,629） | [lsv5853/respan-gateway](https://github.com/lsv5853/respan-gateway) | ⚠️需登录凭据：需自备各厂商 API Key。Rust 开源 LLM 网关，一个端点接 OpenAI/Anthropic/Gemini 等 · Needs your own vendor API keys: open-source Rust LLM gateway, one endpoint for many providers | Apache-2.0 |
+| [chats](https://github.com/sdcb/chats)（★626） | [lsv5853/chats](https://github.com/lsv5853/chats) | ⚠️需登录凭据：需自备 21+ 模型厂商 Key。大模型前端＋AI 网关 · Needs your own provider keys: LLM frontend and AI gateway for 21+ providers | Apache-2.0 |
+| [OpenHands](https://github.com/OpenHands/OpenHands)（★96,784） | [lsv5853/OpenHands](https://github.com/lsv5853/OpenHands) | AI 驱动开发平台：智能体写代码、跑终端与浏览器 · AI-driven development platform | MIT |
+| [rtk](https://github.com/rtk-ai/rtk)（★91,986） | [lsv5853/rtk](https://github.com/lsv5853/rtk) | CLI 代理省 token：常见开发命令输出压缩 60–90%，单 Rust 二进制 · CLI proxy that cuts LLM token use on dev commands by 60-90% | Apache-2.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -680,6 +692,14 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [gorush](https://github.com/appleboy/gorush)（★8,810） | [lsv5853/gorush](https://github.com/lsv5853/gorush) | Go 写的推送通知服务器：自建消息推送通道，可自部署 · Push notification server written in Go, self-hostable | MIT |
 | [rocketmq](https://github.com/apache/rocketmq)（★22,681） | [lsv5853/rocketmq](https://github.com/lsv5853/rocketmq) | Apache 消息队列：云原生消息与流处理平台，可自部署 · Cloud native messaging and streaming platform, self-hostable | Apache-2.0 |
 | [nats-server](https://github.com/nats-io/nats-server)（★21,462） | [lsv5853/nats-server](https://github.com/lsv5853/nats-server) | NATS 消息系统服务器：轻量高性能消息网关底座，可自部署 · High-performance NATS messaging server, self-hostable | Apache-2.0 |
+| [tailcat](https://github.com/tailscale/tailcat)（★12,723） | [lsv5853/tailcat](https://github.com/lsv5853/tailcat) | Tailscale 数据平面上的 netcat：不用控制平面直连 · Netcat over the Tailscale data plane, without the control plane | BSD-3-Clause |
+| [tailremote](https://github.com/LewisOrton/tailremote)（★20,829） | [lsv5853/tailremote](https://github.com/lsv5853/tailremote) | 经 Tailscale 的超低延迟远程桌面（0.5MB 原生端） · Ultra-low-latency remote desktop over Tailscale | AGPL-3.0 |
+| [Termix](https://github.com/Termix-SSH/Termix)（★16,380） | [lsv5853/Termix](https://github.com/lsv5853/Termix) | 自托管服务器管理平台：插件化 SSH/运维面板 · Self-hosted plugin-based server management | Apache-2.0 |
+| [ServerBox](https://github.com/lollipopkit/ServerBox)（★9,509） | [lsv5853/ServerBox](https://github.com/lsv5853/ServerBox) | 跨平台服务器监控管理 App：SSH/SFTP/Docker/Proxmox · Cross-platform server monitor and management app | AGPL-3.0 |
+| [listmonk](https://github.com/knadh/listmonk)（★24,926） | [lsv5853/listmonk](https://github.com/lsv5853/listmonk) | 自托管邮件列表/通讯订阅管理器：单二进制高性能 · Self-hosted newsletter and mailing list manager, single binary | AGPL-3.0 |
+| [homelab](https://github.com/khuedoan/homelab)（★9,802） | [lsv5853/homelab](https://github.com/lsv5853/homelab) | 全自动自托管平台：一条命令从空盘到服务上线 · Fully automated self-hosting platform, one command to running services | GPL-3.0 |
+| [gitleaks](https://github.com/gitleaks/gitleaks)（★32,291） | [lsv5853/gitleaks](https://github.com/lsv5853/gitleaks) | 密钥泄漏扫描：提交前查仓库里的密码与 Token · Find secrets and leaked credentials in repos | MIT |
+| [mobilerun](https://github.com/droidrun/mobilerun)（★10,606） | [lsv5853/mobilerun](https://github.com/lsv5853/mobilerun) | 移动自动化框架：Python/CLI/MCP 控制 Android 与 iOS 真机 · Mobile automation for Android and iOS via Python, CLI or MCP | MIT |
 
 ## 短视频 · Short Video
 
