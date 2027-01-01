@@ -384,6 +384,9 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [chats](https://github.com/sdcb/chats)（★626） | [lsv5853/chats](https://github.com/lsv5853/chats) | ⚠️需登录凭据：需自备 21+ 模型厂商 Key。大模型前端＋AI 网关 · Needs your own provider keys: LLM frontend and AI gateway for 21+ providers | Apache-2.0 |
 | [OpenHands](https://github.com/OpenHands/OpenHands)（★96,784） | [lsv5853/OpenHands](https://github.com/lsv5853/OpenHands) | AI 驱动开发平台：智能体写代码、跑终端与浏览器 · AI-driven development platform | MIT |
 | [rtk](https://github.com/rtk-ai/rtk)（★91,986） | [lsv5853/rtk](https://github.com/lsv5853/rtk) | CLI 代理省 token：常见开发命令输出压缩 60–90%，单 Rust 二进制 · CLI proxy that cuts LLM token use on dev commands by 60-90% | Apache-2.0 |
+| [cpamp](https://github.com/cpamp-hq/cpamp)（★4,183） | [lsv5853/cpamp](https://github.com/lsv5853/cpamp) | 自托管 AI 网关管理面板：请求/用量/成本/配额可观测 · Self-hosted AI gateway management panel with usage and cost observability | MIT |
+| [PyRIT](https://github.com/microsoft/PyRIT)（★5,514） | [lsv5853/PyRIT](https://github.com/lsv5853/PyRIT) | 微软 AI 红队工具包：自动扫描生成式 AI 安全风险 · Microsoft AI red-teaming toolkit for generative AI | MIT |
+| [ai-infra-book](https://github.com/bojieli/ai-infra-book)（★9,161） | [lsv5853/ai-infra-book](https://github.com/lsv5853/ai-infra-book) | 《深入理解 AI Infra》开源书稿：LLM 推理与训练系统设计 · Open book on AI infrastructure: LLM inference and training system design | Apache-2.0 |
 
 ## 科技工具 · Tech & Utilities
 
@@ -700,6 +703,13 @@ Forks do not follow upstream automatically; use "Sync fork" on the fork page whe
 | [homelab](https://github.com/khuedoan/homelab)（★9,802） | [lsv5853/homelab](https://github.com/lsv5853/homelab) | 全自动自托管平台：一条命令从空盘到服务上线 · Fully automated self-hosting platform, one command to running services | GPL-3.0 |
 | [gitleaks](https://github.com/gitleaks/gitleaks)（★32,291） | [lsv5853/gitleaks](https://github.com/lsv5853/gitleaks) | 密钥泄漏扫描：提交前查仓库里的密码与 Token · Find secrets and leaked credentials in repos | MIT |
 | [mobilerun](https://github.com/droidrun/mobilerun)（★10,606） | [lsv5853/mobilerun](https://github.com/lsv5853/mobilerun) | 移动自动化框架：Python/CLI/MCP 控制 Android 与 iOS 真机 · Mobile automation for Android and iOS via Python, CLI or MCP | MIT |
+| [traefik](https://github.com/traefik/traefik)（★66,308） | [lsv5853/traefik](https://github.com/lsv5853/traefik) | 云原生应用代理/反向代理：自动发现服务、HTTPS 终止 · Cloud-native application proxy and reverse proxy | MIT |
+| [primevue](https://github.com/primefaces/primevue)（★14,443） | [lsv5853/primevue](https://github.com/lsv5853/primevue) | PrimeVue：Vue 企业级 UI 组件库 · PrimeVue: enterprise Vue UI component library | MIT |
+| [hyperui](https://github.com/markmead/hyperui)（★12,304） | [lsv5853/hyperui](https://github.com/lsv5853/hyperui) | HyperUI：免费 Tailwind CSS v4 组件集 · Free Tailwind CSS v4 components | MIT |
+| [vue-echarts](https://github.com/ecomfe/vue-echarts)（★10,750） | [lsv5853/vue-echarts](https://github.com/lsv5853/vue-echarts) | Vue 的 ECharts 图表组件封装 · Vue component for Apache ECharts | MIT |
+| [mitosis](https://github.com/BuilderIO/mitosis)（★14,510） | [lsv5853/mitosis](https://github.com/lsv5853/mitosis) | 组件写一次编译到 React/Vue/Qwik/Solid 等多框架 · Write components once, compile to React, Vue, Qwik, Solid and more | MIT |
+| [marko](https://github.com/marko-js/marko)（★14,497） | [lsv5853/marko](https://github.com/lsv5853/marko) | Marko：声明式 HTML 前端语言/框架 · Declarative HTML-based frontend language | MIT |
+| [tiny-vue](https://github.com/opentiny/tiny-vue)（★2,279） | [lsv5853/tiny-vue](https://github.com/lsv5853/tiny-vue) | TinyVue：OpenTiny 企业级 Vue UI 组件库 · TinyVue enterprise Vue UI component library | MIT |
 
 ## 短视频 · Short Video
 
